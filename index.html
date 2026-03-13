@@ -3,261 +3,289 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="OnDeviceAI - Privacy-first AI assistant with Apple Intelligence integration. Hybrid AI that runs entirely on your iPhone.">
-    <meta name="keywords" content="AI, iOS, privacy, on-device, Apple Intelligence, MLX, Swift, offline AI, hybrid AI">
+    <meta name="description" content="OnDeviceAI — Privacy-first AI assistant for iOS. Powered by Apple Intelligence and on-device MLX models. No cloud, no tracking, 100% private.">
+    <meta name="keywords" content="AI, iOS, privacy, on-device, Apple Intelligence, MLX, Swift, offline AI">
     <meta name="author" content="Simon Azoulay">
-    
-    <!-- Open Graph / Facebook -->
+
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/">
-    <meta property="og:title" content="OnDeviceAI - Privacy-First AI with Apple Intelligence">
-    <meta property="og:description" content="Revolutionary hybrid AI assistant combining Apple Intelligence with advanced MLX models. All processing on-device.">
-    
-    <!-- Twitter -->
-    <meta property="twitter:card" content="summary_large_image">
-    <meta property="twitter:creator" content="@SimonAzoulayFr">
-    
-    <title>OnDeviceAI - Privacy-First AI with Apple Intelligence</title>
+    <meta property="og:title" content="OnDeviceAI — AI That Respects Your Privacy">
+    <meta property="og:description" content="Privacy-first AI assistant for iPhone. Apple Intelligence + on-device MLX models. Zero data collection.">
+    <meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/images/og-card.png">
+
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@SimonAzoulayFr">
+    <meta name="twitter:title" content="OnDeviceAI — AI That Respects Your Privacy">
+    <meta name="twitter:description" content="Privacy-first AI assistant for iPhone. Apple Intelligence + on-device MLX models.">
+
+    <title>OnDeviceAI — Privacy-First AI for iPhone</title>
+    <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">🤖 OnDeviceAI</a>
-            <ul class="nav-menu">
-                <li class="nav-item"><a href="#features" class="nav-link">Features</a></li>
-                <li class="nav-item"><a href="#screenshots" class="nav-link">Screenshots</a></li>
-                <li class="nav-item"><a href="support.html" class="nav-link">Support</a></li>
-                <li class="nav-item"><a href="privacy.html" class="nav-link">Privacy</a></li>
-                <li class="nav-item"><a href="https://x.com/SimonAzoulayFr" target="_blank" class="nav-link">Contact</a></li>
-            </ul>
-            <div class="nav-toggle">
-                <span class="bar"></span>
-                <span class="bar"></span>
-                <span class="bar"></span>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section class="hero">
-        <div class="container">
-            <h1>AI that respects<br>your privacy</h1>
-            <p class="hero-subtitle">Hybrid AI with Apple Intelligence Integration</p>
-            <p class="hero-description">
-                Experience instant AI responses with Apple Intelligence, enhanced by advanced MLX models. 
-                Revolutionary hybrid architecture that runs entirely on your iPhone — no data ever leaves your device.
-            </p>
-            <div class="hero-buttons">
-                <a href="#screenshots" class="btn-primary">See Screenshots</a>
-                <a href="https://github.com/monsiaz/ondevice_ai" target="_blank" class="btn-secondary">View on GitHub</a>
-            </div>
-        </div>
-    </section>
+<a href="#main" class="skip-link">Skip to main content</a>
 
-    <!-- Screenshots Section -->
-    <section id="screenshots" class="screenshots">
-        <div class="container">
-            <h2>See OnDeviceAI in Action</h2>
-            <p class="section-subtitle">Beautiful, native iOS interface with real-time AI responses</p>
-            
-            <div class="screenshot-grid">
-                <div class="screenshot-item" data-aos="fade-up" data-aos-delay="100">
-                    <img src="images/IMG_5476.PNG" alt="OnDeviceAI Main Interface" loading="lazy">
-                    <h3>Main Chat Interface</h3>
-                    <p>Clean SwiftUI design with real-time streaming</p>
-                </div>
-                <div class="screenshot-item" data-aos="fade-up" data-aos-delay="200">
-                    <img src="images/IMG_5477.PNG" alt="Real-time AI Streaming" loading="lazy">
-                    <h3>AI Conversation</h3>
-                    <p>Intelligent responses generated on-device</p>
-                </div>
-                <div class="screenshot-item" data-aos="fade-up" data-aos-delay="300">
-                    <img src="images/IMG_5478.PNG" alt="Model Management" loading="lazy">
-                    <h3>Model Management</h3>
-                    <p>Choose and download AI models locally</p>
-                </div>
-                <div class="screenshot-item" data-aos="fade-up" data-aos-delay="400">
-                    <img src="images/IMG_5482.PNG" alt="Privacy Features" loading="lazy">
-                    <h3>Privacy & Legal</h3>
-                    <p>Complete transparency and user control</p>
-                </div>
-                <div class="screenshot-item" data-aos="fade-up" data-aos-delay="500">
-                    <img src="images/IMG_5483.PNG" alt="Performance Monitor" loading="lazy">
-                    <h3>Performance Monitoring</h3>
-                    <p>Smart thermal and memory management</p>
-                </div>
-                <div class="screenshot-item" data-aos="fade-up" data-aos-delay="600">
-                    <img src="images/IMG_5484.PNG" alt="Device Optimization" loading="lazy">
-                    <h3>Device Optimization</h3>
-                    <p>Model recommendations by device capability</p>
-                </div>
-            </div>
-        </div>
-    </section>
+<nav class="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+        <a href="/" class="nav-brand">
+            <img src="logo.png" alt="OnDeviceAI" width="32" height="32" class="nav-logo-img">
+            <span>OnDeviceAI</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" role="list">
+            <li><a href="#features">Features</a></li>
+            <li><a href="#models">Models</a></li>
+            <li><a href="#screenshots">Screenshots</a></li>
+            <li><a href="#privacy">Privacy</a></li>
+            <li><a href="support.html">Support</a></li>
+        </ul>
+    </div>
+</nav>
 
-    <!-- Features Section -->
-    <section id="features" class="features">
-        <div class="container">
+<main id="main">
+
+<section class="hero">
+    <div class="container">
+        <div class="hero-badge">100% On-Device &bull; Zero Data Collection</div>
+        <h1>AI that stays<br><span class="gradient-text">on your iPhone</span></h1>
+        <p class="hero-sub">Powerful AI assistant combining Apple Intelligence with advanced MLX models. Everything runs locally — your conversations never leave your device.</p>
+        <div class="hero-actions">
+            <a href="https://apps.apple.com" class="btn btn-primary">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                Download on the App Store
+            </a>
+            <a href="#screenshots" class="btn btn-ghost">See it in action</a>
+        </div>
+        <div class="hero-stats">
+            <div class="stat"><strong>0</strong> data sent to cloud</div>
+            <div class="stat"><strong>20+</strong> AI models available</div>
+            <div class="stat"><strong>4</strong> languages supported</div>
+        </div>
+    </div>
+</section>
+
+<section id="features" class="features">
+    <div class="container">
+        <div class="section-header">
             <h2>Why OnDeviceAI?</h2>
-            <p class="section-subtitle">Privacy-first AI that never compromises your data</p>
-            
-            <div class="features-grid">
-                <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
-                    <div class="feature-icon">🧠</div>
-                    <h3>Apple Intelligence First</h3>
-                    <p>Native iOS AI integration provides instant, high-quality responses with zero setup required.</p>
+            <p>The only AI assistant that combines Apple's native intelligence with open-source models — all running entirely on your iPhone.</p>
+        </div>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon" style="background: linear-gradient(135deg, #667eea20, #764ba220)">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#667eea" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
                 </div>
-                
-                <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
-                    <div class="feature-icon">⚡</div>
-                    <h3>Hybrid Performance</h3>
-                    <p>Seamless switching between Apple Intelligence and MLX models for optimal performance.</p>
+                <h3>Complete Privacy</h3>
+                <p>Zero analytics, zero tracking, zero cloud processing. Your conversations exist only on your device. GDPR compliant by design.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" style="background: linear-gradient(135deg, #f093fb20, #f5576c20)">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#f5576c" stroke-width="2"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
                 </div>
-                
-                <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
-                    <div class="feature-icon">📱</div>
-                    <h3>Native iOS</h3>
-                    <p>Beautiful SwiftUI interface that feels at home on your iPhone.</p>
+                <h3>Apple Intelligence First</h3>
+                <p>Native integration with iOS 26+ Neural Engine. Instant responses with zero setup. The fastest on-device AI experience.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" style="background: linear-gradient(135deg, #4facfe20, #00f2fe20)">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4facfe" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
                 </div>
-                
-                <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
-                    <div class="feature-icon">🚀</div>
-                    <h3>Zero Setup</h3>
-                    <p>Start chatting instantly with Apple Intelligence. No downloads, no configuration required.</p>
+                <h3>20+ Open Models</h3>
+                <p>Download Llama 3.2, Qwen 2.5, Gemma 2, Phi-3.5, and more. Smart recommendations based on your device capabilities.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" style="background: linear-gradient(135deg, #43e97b20, #38f9d720)">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#43e97b" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2" ry="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
                 </div>
-                
-                <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
-                    <div class="feature-icon">🛡️</div>
-                    <h3>Complete Privacy</h3>
-                    <p>All processing on-device with Apple ecosystem integration. Your data never leaves your iPhone.</p>
+                <h3>Works Offline</h3>
+                <p>Full functionality without internet. Perfect for flights, remote areas, or when you simply want to disconnect.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" style="background: linear-gradient(135deg, #fa709a20, #fee14020)">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#fa709a" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
                 </div>
-                
-                <div class="feature-card" data-aos="fade-up" data-aos-delay="600">
-                    <div class="feature-icon">🌐</div>
-                    <h3>Works Offline</h3>
-                    <p>Full functionality without internet. Your AI assistant is always available.</p>
+                <h3>Real-Time Streaming</h3>
+                <p>See responses as they're generated, token by token. With live performance stats showing tokens per second.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon" style="background: linear-gradient(135deg, #a18cd120, #fbc2eb20)">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#a18cd1" stroke-width="2"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
                 </div>
+                <h3>Smart Performance</h3>
+                <p>Automatic thermal management and memory optimization. The app adapts to your device's capabilities in real-time.</p>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Privacy Promise -->
-    <section class="privacy-promise">
-        <div class="container">
+<section id="models" class="models">
+    <div class="container">
+        <div class="section-header">
+            <h2>Choose Your Model</h2>
+            <p>From ultra-fast 260MB models to powerful 5GB reasoning engines. Pick the right model for your needs.</p>
+        </div>
+        <div class="model-tiers">
+            <div class="tier">
+                <div class="tier-badge tier-fast">Fast &amp; Light</div>
+                <h3>Quick Conversations</h3>
+                <ul>
+                    <li><strong>Qwen 2.5 0.5B</strong> — 350 MB, ultra-fast</li>
+                    <li><strong>OpenELM 450M</strong> — 260 MB, Apple's own</li>
+                    <li><strong>Llama 3.2 1B</strong> — 700 MB, latest Meta</li>
+                    <li><strong>SmolLM2 1.7B</strong> — 950 MB, balanced</li>
+                    <li><strong>Phi-3.5 Mini</strong> — 2.1 GB, strong reasoning</li>
+                </ul>
+                <div class="tier-device">iPhone 15+</div>
+            </div>
+            <div class="tier tier-featured">
+                <div class="tier-badge tier-balanced">Recommended</div>
+                <h3>Best Balance</h3>
+                <ul>
+                    <li><strong>Qwen 2.5 3B</strong> — 1.8 GB, versatile</li>
+                    <li><strong>Llama 3.2 3B</strong> — 1.8 GB, latest Meta</li>
+                    <li><strong>Gemma 2 2B</strong> — 1.2 GB, Google creative</li>
+                    <li><strong>Mistral Nemo 12B</strong> — 2.4 GB, multilingual</li>
+                </ul>
+                <div class="tier-device">iPhone 15 Pro+</div>
+            </div>
+            <div class="tier">
+                <div class="tier-badge tier-power">Maximum Power</div>
+                <h3>Complex Tasks</h3>
+                <ul>
+                    <li><strong>Llama 3.1 8B</strong> — 4.2 GB, flagship</li>
+                    <li><strong>Qwen 2.5 7B</strong> — 4.1 GB, top reasoning</li>
+                    <li><strong>Gemma 2 9B</strong> — 5.1 GB, Google premium</li>
+                    <li><strong>Qwen Coder 7B</strong> — 4.2 GB, 90+ languages</li>
+                </ul>
+                <div class="tier-device">iPhone 16 Pro+</div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="screenshots" class="screenshots">
+    <div class="container">
+        <div class="section-header">
+            <h2>See It In Action</h2>
+            <p>Native SwiftUI interface designed for a fluid, responsive experience.</p>
+        </div>
+        <div class="screenshot-scroll">
+            <div class="screenshot-track">
+                <figure class="screenshot-item">
+                    <img src="images/IMG_5476.PNG" alt="OnDeviceAI main chat interface with AI response streaming" width="300" height="650" loading="lazy">
+                    <figcaption>Chat Interface</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="images/IMG_5477.PNG" alt="Real-time AI response with token streaming and performance stats" width="300" height="650" loading="lazy">
+                    <figcaption>Streaming Responses</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="images/IMG_5478.PNG" alt="Model selection screen with Apple Intelligence and MLX models" width="300" height="650" loading="lazy">
+                    <figcaption>Model Selection</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="images/IMG_5479.PNG" alt="App settings with theme, language, and AI configuration options" width="300" height="650" loading="lazy">
+                    <figcaption>Settings</figcaption>
+                </figure>
+                <figure class="screenshot-item">
+                    <img src="images/IMG_5482.PNG" alt="Privacy documentation and resource pages" width="300" height="650" loading="lazy">
+                    <figcaption>Resources</figcaption>
+                </figure>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="privacy" class="privacy-section">
+    <div class="container">
+        <div class="privacy-grid">
             <div class="privacy-content">
-                <div class="privacy-text" data-aos="fade-right">
-                    <h2>Privacy isn't a feature.<br>It's the foundation.</h2>
-                    <p>
-                        In a world where AI companies collect every conversation, 
-                        OnDeviceAI takes a different approach. We believe your thoughts 
-                        and conversations belong to you — and you alone.
-                    </p>
-                    <div class="privacy-badges">
-                        <span class="badge">✅ No Data Collection</span>
-                        <span class="badge">✅ GDPR Compliant</span>
-                        <span class="badge">✅ No Tracking</span>
-                        <span class="badge">✅ Open Source</span>
+                <h2>Built for Privacy</h2>
+                <p>Unlike cloud-based AI assistants, OnDeviceAI processes everything locally. There is no server. There is no account. There is nothing to breach.</p>
+                <ul class="privacy-list">
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#34c759" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        No data collection of any kind
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#34c759" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        No analytics or tracking
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#34c759" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        No cloud processing — ever
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#34c759" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        No account or sign-up required
+                    </li>
+                    <li>
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#34c759" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+                        GDPR &amp; CCPA compliant by design
+                    </li>
+                </ul>
+                <a href="privacy.html" class="btn btn-ghost">Read Privacy Policy</a>
+            </div>
+            <div class="privacy-visual">
+                <div class="privacy-card">
+                    <div class="lock-icon">
+                        <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
                     </div>
-                    <a href="privacy.html" class="btn-primary">Read Privacy Policy</a>
-                </div>
-                
-                <div class="privacy-visual" data-aos="fade-left">
-                    <div class="privacy-icon">🏠</div>
-                    <p>Your data stays<br><strong>on your device</strong></p>
+                    <p class="privacy-card-text">Your data never leaves this device</p>
                 </div>
             </div>
         </div>
-    </section>
+    </div>
+</section>
 
-    <!-- Tech Stack -->
-    <section class="tech-stack">
-        <div class="container">
-            <h2>Built with cutting-edge technology</h2>
-            <p class="section-subtitle">Leveraging Apple's ecosystem for maximum performance</p>
-            
-            <div class="tech-grid">
-                <div class="tech-item" data-aos="zoom-in" data-aos-delay="100">
-                    <h3>Apple Intelligence</h3>
-                    <p>Native iOS AI framework for instant, high-quality responses</p>
-                </div>
-                <div class="tech-item" data-aos="zoom-in" data-aos-delay="200">
-                    <h3>MLX Swift</h3>
-                    <p>Advanced machine learning framework for specialized AI models</p>
-                </div>
-                <div class="tech-item" data-aos="zoom-in" data-aos-delay="300">
-                    <h3>Hybrid Architecture</h3>
-                    <p>Intelligent routing between Apple AI and custom models</p>
-                </div>
-                <div class="tech-item" data-aos="zoom-in" data-aos-delay="400">
-                    <h3>SwiftUI & Neural Engine</h3>
-                    <p>Native interface with dedicated AI processing optimization</p>
-                </div>
+<section class="cta">
+    <div class="container">
+        <h2>Ready to try private AI?</h2>
+        <p>Free to download. No account needed. Start chatting in seconds.</p>
+        <a href="https://apps.apple.com" class="btn btn-primary btn-lg">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            Download for iPhone
+        </a>
+    </div>
+</section>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="logo.png" alt="OnDeviceAI" width="40" height="40">
+                <p>AI that respects your privacy.<br>Made in France.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Product</h4>
+                <a href="#features">Features</a>
+                <a href="#models">Models</a>
+                <a href="#screenshots">Screenshots</a>
+                <a href="CHANGELOG.md">Changelog</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="support.html">Support</a>
+                <a href="choices.html">Your Choices</a>
+                <a href="LICENSES.md">Licenses</a>
+            </div>
+            <div class="footer-links">
+                <h4>Connect</h4>
+                <a href="https://x.com/SimonAzoulayFr" target="_blank" rel="noopener">X / Twitter</a>
+                <a href="https://github.com/monsiaz/ondevice_ai" target="_blank" rel="noopener">GitHub</a>
             </div>
         </div>
-    </section>
-
-    <!-- CTA Section -->
-    <section class="cta">
-        <div class="container">
-            <h2>Ready for truly private AI?</h2>
-            <p>Join the privacy revolution and experience AI that respects your data.</p>
-            <div class="cta-buttons">
-                <a href="https://github.com/monsiaz/ondevice_ai" target="_blank" class="btn-primary">Explore on GitHub</a>
-                <a href="https://x.com/SimonAzoulayFr" target="_blank" class="btn-secondary">Follow Updates</a>
-            </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Simon Azoulay. All rights reserved.</p>
         </div>
-    </section>
+    </div>
+</footer>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3>🤖 OnDeviceAI</h3>
-                    <p>AI that respects your privacy</p>
-                </div>
-                
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Product</h4>
-                        <ul>
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="#features">Features</a></li>
-                            <li><a href="#screenshots">Screenshots</a></li>
-                            <li><a href="https://github.com/monsiaz/ondevice_ai" target="_blank">Source Code</a></li>
-                        </ul>
-                    </div>
-                    
-                    <div class="footer-column">
-                        <h4>Support</h4>
-                        <ul>
-                            <li><a href="support.html">How it Works</a></li>
-                            <li><a href="privacy.html">Privacy Policy</a></li>
-                            <li><a href="choices.html">Privacy Choices</a></li>
-                            <li><a href="https://x.com/SimonAzoulayFr" target="_blank">Contact</a></li>
-                        </ul>
-                    </div>
-                    
-                    <div class="footer-column">
-                        <h4>Developer</h4>
-                        <ul>
-                            <li><a href="https://x.com/SimonAzoulayFr" target="_blank">Simon Azoulay</a></li>
-                            <li><a href="https://x.com/SimonAzoulayFr" target="_blank">X/Twitter</a></li>
-                            <li>Made in France 🇫🇷</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2025 Simon Azoulay. Privacy-first AI for everyone.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
-<!-- Force GitHub Pages deployment -->
