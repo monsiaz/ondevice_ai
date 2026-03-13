@@ -1,0 +1,32 @@
+# Source code (private, not in public repo)
+Sources/
+OnDeviceAI/
+*.xcodeproj/
+*.xcworkspace/
+*.xcarchive/
+ExportOptions.plist
+project.yml
+gen.sh
+
+# Build artifacts
+*.safetensors
+*.bin
+*.onnx
+DerivedData/
+build/
+Build/
+*.hmap
+*.ipa
+
+# macOS
+.DS_Store
+**/.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Swift Package Manager
+.swiftpm/
+.build/
+Pods/
+Carthage/
