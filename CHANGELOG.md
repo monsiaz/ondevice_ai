@@ -4,6 +4,10 @@ Changes to this repository, which hosts the OnDeviceAI website. Entries come fro
 
 ## 2026-12-10
 
+- Redesigned the four pages around one line that draws itself as the reader scrolls. Added `home.css`, `line-path.js`, `assets/` and `vendor/gsap/`.
+- Listed the seven downloadable models with their download sizes.
+- Added the support email address to `support.html` and `privacy.html`.
+- Removed `logo.png`. The logo now comes from `assets/logo.svg`.
 - Rewrote `index.html`, `privacy.html`, `support.html` and `choices.html` to describe the rewritten app: Apple Intelligence or open models run with MLX, iOS 26 or later.
 - Removed performance figures, device tiers and the old model list from the pages.
 - Removed the screenshots of the previous interface from the pages.
