@@ -3,220 +3,109 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="OnDeviceAI Privacy Choices - Complete control over your data and privacy settings.">
-    <title>OnDeviceAI - Your Privacy Choices</title>
+    <meta name="description" content="How to delete conversations and models in OnDeviceAI, and how to choose what the app downloads.">
+    <title>OnDeviceAI: Your Choices</title>
+    <link rel="icon" type="image/png" href="logo.png">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <a href="index.html" class="nav-logo">🤖 OnDeviceAI</a>
-            <ul class="nav-menu">
-                <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
-                <li class="nav-item"><a href="index.html#features" class="nav-link">Features</a></li>
-                <li class="nav-item"><a href="support.html" class="nav-link">Support</a></li>
-                <li class="nav-item"><a href="privacy.html" class="nav-link">Privacy</a></li>
-                <li class="nav-item"><a href="https://x.com/SimonAzoulayFr" target="_blank" class="nav-link">Contact</a></li>
-            </ul>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section class="hero" style="background: linear-gradient(135deg, #af52de 0%, #8e44ad 100%);">
-        <div class="container">
-            <h1>Your Privacy Choices</h1>
-            <p class="hero-description">
-                Complete transparency and control over your data with OnDeviceAI
-            </p>
-        </div>
-    </section>
+<a href="#main" class="skip-link">Skip to main content</a>
 
-    <!-- Good News Banner -->
-    <section class="privacy-promise" style="background: linear-gradient(135deg, #34c759 0%, #30d158 100%);">
-        <div class="container">
-            <div style="text-align: center; max-width: 600px; margin: 0 auto;">
-                <h2 style="margin-bottom: 1rem;">🎉 Good News!</h2>
-                <p style="font-size: 1.2rem;">
-                    With OnDeviceAI, all your data stays on your device by default. 
-                    You already have maximum privacy without needing to configure anything!
-                </p>
+<nav class="nav" aria-label="Main navigation">
+    <div class="nav-inner">
+        <a href="index.html" class="nav-brand">
+            <img src="logo.png" alt="" width="32" height="32" class="nav-logo-img">
+            <span>OnDeviceAI</span>
+        </a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links">
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#models">Models</a></li>
+            <li><a href="privacy.html">Privacy</a></li>
+            <li><a href="support.html">Support</a></li>
+        </ul>
+    </div>
+</nav>
+
+<main id="main">
+
+<section class="hero hero-page">
+    <div class="container">
+        <h1>Your Choices</h1>
+        <p class="hero-sub">How to delete what the app stores on your iPhone, and how to decide what it downloads.</p>
+    </div>
+</section>
+
+<div class="prose">
+    <h2>Nothing to opt out of</h2>
+    <p>OnDeviceAI has no account, no analytics, no tracking and no advertising, so it has no opt-out settings. Your conversations, your settings and the models you download stay on your iPhone. The steps below remove them.</p>
+
+    <h2>Conversations</h2>
+    <h3>Delete one conversation</h3>
+    <ol>
+        <li>Open History.</li>
+        <li>Swipe the conversation to the left.</li>
+        <li>Tap <strong>Delete</strong>.</li>
+    </ol>
+    <h3>Delete all conversations</h3>
+    <ol>
+        <li>Open Settings in the app.</li>
+        <li>Under Data, tap <strong>Delete all conversations</strong> and confirm.</li>
+    </ol>
+    <p>The app cannot restore a deleted conversation.</p>
+
+    <h2>Models</h2>
+    <h3>Choose what to download</h3>
+    <p>The app downloads a model only when you tap <strong>Download</strong> on the Models screen. That download from Hugging Face is the only time the app uses the network. You can cancel it while it runs.</p>
+    <h3>Delete a model</h3>
+    <p>On the Models screen, tap the trash icon next to a downloaded model and confirm. You can download it again later.</p>
+
+    <h2>Apple Intelligence</h2>
+    <p>You decide in the Settings app, under Apple Intelligence &amp; Siri, whether Apple Intelligence is on. In OnDeviceAI, the model menu on the chat screen lets you choose between Apple Intelligence and a downloaded model.</p>
+
+    <h2>Remove everything</h2>
+    <p>Deleting the app from your iPhone removes everything it stored: conversations, settings and models.</p>
+
+    <h2>Questions</h2>
+    <p>Read the <a href="privacy.html">privacy policy</a>, or write to the developer: <a href="https://x.com/SimonAzoulayFr" target="_blank" rel="noopener">@SimonAzoulayFr on X</a>.</p>
+</div>
+
+</main>
+
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <img src="logo.png" alt="" width="40" height="40">
+                <p>Private chat for iPhone,<br>running on the device.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Product</h4>
+                <a href="index.html#features">Features</a>
+                <a href="index.html#models">Models</a>
+                <a href="index.html#privacy">Privacy</a>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <a href="privacy.html">Privacy Policy</a>
+                <a href="choices.html">Your Choices</a>
+                <a href="https://github.com/monsiaz/ondevice_ai/blob/main/LICENSES.md" target="_blank" rel="noopener">Licences</a>
+            </div>
+            <div class="footer-links">
+                <h4>Help</h4>
+                <a href="support.html">Support</a>
+                <a href="https://x.com/SimonAzoulayFr" target="_blank" rel="noopener">X / Twitter</a>
             </div>
         </div>
-    </section>
-
-    <!-- Control Sections -->
-    <section class="features">
-        <div class="container">
-            <div style="max-width: 900px; margin: 0 auto;">
-                
-                <!-- Conversation Data -->
-                <div class="feature-card" style="text-align: left; margin-bottom: 3rem;" data-aos="fade-up">
-                    <div style="display: flex; align-items: center; margin-bottom: 1.5rem;">
-                        <span style="font-size: 2rem; margin-right: 1rem;">💬</span>
-                        <h2 style="color: #007aff; margin: 0;">Conversation Data</h2>
-                    </div>
-                    <p style="margin-bottom: 2rem;">Your chat history is stored locally on your device and never transmitted anywhere. Here's how you can manage it:</p>
-                    
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-                        <div style="background: #f8f9fa; padding: 2rem; border-radius: 16px; border-left: 4px solid #34c759;">
-                            <h3 style="color: #34c759; margin-bottom: 0.5rem;">Clear Individual Conversations</h3>
-                            <p style="color: #34c759; font-weight: 600; margin-bottom: 1rem;">Status: Full Control ✓</p>
-                            <ul style="padding-left: 1.5rem; color: #666;">
-                                <li>Open OnDeviceAI app</li>
-                                <li>Tap the trash icon during any conversation</li>
-                                <li>Conversation is immediately deleted from your device</li>
-                            </ul>
-                        </div>
-                        
-                        <div style="background: #f8f9fa; padding: 2rem; border-radius: 16px; border-left: 4px solid #007aff;">
-                            <h3 style="color: #007aff; margin-bottom: 0.5rem;">Clear All Data</h3>
-                            <p style="color: #007aff; font-weight: 600; margin-bottom: 1rem;">Status: Complete Removal ✓</p>
-                            <ul style="padding-left: 1.5rem; color: #666;">
-                                <li>Go to iOS Settings → General → iPhone Storage</li>
-                                <li>Find OnDeviceAI in the app list</li>
-                                <li>Tap "Delete App" to remove all data permanently</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- AI Models -->
-                <div class="feature-card" style="text-align: left; margin-bottom: 3rem;" data-aos="fade-up" data-aos-delay="100">
-                    <div style="display: flex; align-items: center; margin-bottom: 1.5rem;">
-                        <span style="font-size: 2rem; margin-right: 1rem;">🧠</span>
-                        <h2 style="color: #007aff; margin: 0;">AI Models</h2>
-                    </div>
-                    <p style="margin-bottom: 2rem;">Downloaded AI models are stored locally and can be managed completely by you:</p>
-                    
-                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-                        <div style="background: #f8f9fa; padding: 2rem; border-radius: 16px; border-left: 4px solid #ff9500;">
-                            <h3 style="color: #ff9500; margin-bottom: 0.5rem;">Delete Individual Models</h3>
-                            <p style="color: #ff9500; font-weight: 600; margin-bottom: 1rem;">Status: Full Control ✓</p>
-                            <ul style="padding-left: 1.5rem; color: #666;">
-                                <li>Open OnDeviceAI app</li>
-                                <li>Navigate to Settings or Model Selector</li>
-                                <li>Choose models to delete and free up storage</li>
-                            </ul>
-                        </div>
-                        
-                        <div style="background: #f8f9fa; padding: 2rem; border-radius: 16px; border-left: 4px solid #5856d6;">
-                            <h3 style="color: #5856d6; margin-bottom: 0.5rem;">Choose What to Download</h3>
-                            <p style="color: #5856d6; font-weight: 600; margin-bottom: 1rem;">Status: Explicit Permission ✓</p>
-                            <ul style="padding-left: 1.5rem; color: #666;">
-                                <li>Models are never downloaded automatically</li>
-                                <li>You choose which models to install</li>
-                                <li>Cancel downloads anytime during the process</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Comparison Table -->
-                <div class="feature-card" style="text-align: left; margin-bottom: 3rem;" data-aos="fade-up" data-aos-delay="200">
-                    <h2 style="color: #007aff; margin-bottom: 1.5rem; text-align: center;">OnDeviceAI vs. Other AI Services</h2>
-                    <p style="text-align: center; margin-bottom: 2rem;">See how OnDeviceAI compares to cloud-based AI assistants:</p>
-                    
-                    <div style="overflow-x: auto;">
-                        <table style="width: 100%; border-collapse: collapse; background: white; border-radius: 12px; overflow: hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1);">
-                            <thead>
-                                <tr style="background: #f8f9fa;">
-                                    <th style="padding: 1.5rem; text-align: left; font-weight: 600;">Privacy Feature</th>
-                                    <th style="padding: 1.5rem; text-align: center; font-weight: 600; color: #007aff;">OnDeviceAI</th>
-                                    <th style="padding: 1.5rem; text-align: center; font-weight: 600;">Cloud AI Services</th>
-                                </tr>
-                            </thead>
-                            <tbody>
-                                <tr>
-                                    <td style="padding: 1rem 1.5rem; border-bottom: 1px solid #f0f0f0;">Conversations stay on device</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; border-bottom: 1px solid #f0f0f0; color: #34c759; font-weight: 600;">✓ Always</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; border-bottom: 1px solid #f0f0f0; color: #ff3b30; font-weight: 600;">✗ Sent to servers</td>
-                                </tr>
-                                <tr>
-                                    <td style="padding: 1rem 1.5rem; border-bottom: 1px solid #f0f0f0;">No user accounts required</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; border-bottom: 1px solid #f0f0f0; color: #34c759; font-weight: 600;">✓ Anonymous</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; border-bottom: 1px solid #f0f0f0; color: #ff3b30; font-weight: 600;">✗ Account required</td>
-                                </tr>
-                                <tr>
-                                    <td style="padding: 1rem 1.5rem; border-bottom: 1px solid #f0f0f0;">Works completely offline</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; border-bottom: 1px solid #f0f0f0; color: #34c759; font-weight: 600;">✓ Full functionality</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; border-bottom: 1px solid #f0f0f0; color: #ff3b30; font-weight: 600;">✗ Requires internet</td>
-                                </tr>
-                                <tr>
-                                    <td style="padding: 1rem 1.5rem; border-bottom: 1px solid #f0f0f0;">User controls all data</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; border-bottom: 1px solid #f0f0f0; color: #34c759; font-weight: 600;">✓ Complete control</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; border-bottom: 1px solid #f0f0f0; color: #ff3b30; font-weight: 600;">✗ Company retains data</td>
-                                </tr>
-                                <tr>
-                                    <td style="padding: 1rem 1.5rem;">GDPR/CCPA compliant by design</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; color: #34c759; font-weight: 600;">✓ Built-in compliance</td>
-                                    <td style="padding: 1rem 1.5rem; text-align: center; color: #ff3b30; font-weight: 600;">✗ Complex opt-outs</td>
-                                </tr>
-                            </tbody>
-                        </table>
-                    </div>
-                </div>
-
-                <!-- Contact -->
-                <div class="feature-card" style="background: linear-gradient(135deg, #007aff, #5856d6); color: white; text-align: center;" data-aos="fade-up" data-aos-delay="300">
-                    <h2 style="color: white; margin-bottom: 1rem;">Questions About Your Privacy?</h2>
-                    <p style="margin-bottom: 2rem; font-size: 1.1rem;">
-                        If you have any questions about your privacy choices or need help with data management
-                    </p>
-                    <a href="https://x.com/SimonAzoulayFr" target="_blank" style="display: inline-flex; align-items: center; gap: 0.8rem; background: rgba(255,255,255,0.2); color: white; text-decoration: none; padding: 1rem 2rem; border-radius: 12px; font-weight: 600; backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.3); transition: all 0.3s ease;">
-                        <span style="font-size: 1.5rem;">🐦</span>
-                        DM @SimonAzoulayFr on X/Twitter
-                    </a>
-                    <p style="margin-top: 1rem; font-size: 0.9rem; opacity: 0.8;">Response within 5 business days guaranteed</p>
-                </div>
-            </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Simon Azoulay. All rights reserved.</p>
         </div>
-    </section>
+    </div>
+</footer>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-brand">
-                    <h3>🤖 OnDeviceAI</h3>
-                    <p>AI that respects your privacy</p>
-                </div>
-                
-                <div class="footer-links">
-                    <div class="footer-column">
-                        <h4>Product</h4>
-                        <ul>
-                            <li><a href="index.html">Home</a></li>
-                            <li><a href="index.html#features">Features</a></li>
-                            <li><a href="index.html#screenshots">Screenshots</a></li>
-                        </ul>
-                    </div>
-                    
-                    <div class="footer-column">
-                        <h4>Legal</h4>
-                        <ul>
-                            <li><a href="support.html">Support</a></li>
-                            <li><a href="privacy.html">Privacy Policy</a></li>
-                            <li><a href="choices.html">Privacy Choices</a></li>
-                        </ul>
-                    </div>
-                    
-                    <div class="footer-column">
-                        <h4>Developer</h4>
-                        <ul>
-                            <li><a href="https://x.com/SimonAzoulayFr" target="_blank">Simon Azoulay</a></li>
-                            <li>Made in France 🇫🇷</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2025 Simon Azoulay. Privacy-first AI for everyone.</p>
-            </div>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+<script src="script.js"></script>
 </body>
 </html>

@@ -125,6 +125,7 @@ ul { list-style: none; }
 /* === Models === */
 .models { padding: 100px 0; background: #f5f5f7; }
 .model-tiers { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.model-tiers-two { grid-template-columns: 1fr 1.4fr; align-items: start; max-width: 960px; margin: 0 auto; }
 .tier {
     background: #fff; border-radius: 20px; padding: 36px 28px;
     border: 1px solid rgba(0,0,0,0.06); position: relative;
@@ -146,28 +147,12 @@ ul { list-style: none; }
 .tier li:last-child { border: none; }
 .tier li strong { color: #1d1d1f; }
 .tier-device {
-    font-size: 0.8rem; font-weight: 600; color: #8e8e93;
+    font-size: 0.8rem; font-weight: 600; color: #6e6e73;
     padding-top: 12px; border-top: 1px solid #f0f0f0;
 }
 
-/* === Screenshots === */
-.screenshots { padding: 100px 0; overflow: hidden; }
-.screenshot-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; padding: 20px 0; }
-.screenshot-track { display: flex; gap: 24px; padding: 0 24px; }
-.screenshot-item {
-    flex: 0 0 auto; text-align: center;
-}
-.screenshot-item img {
-    width: 260px; height: auto; border-radius: 24px;
-    box-shadow: 0 20px 60px rgba(0,0,0,0.12); transition: transform 0.3s ease;
-}
-.screenshot-item:hover img { transform: translateY(-6px); }
-.screenshot-item figcaption {
-    margin-top: 12px; font-size: 0.85rem; font-weight: 600; color: #6e6e73;
-}
-
 /* === Privacy === */
-.privacy-section { padding: 100px 0; background: #f5f5f7; }
+.privacy-section { padding: 100px 0; }
 .privacy-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; align-items: center; }
 .privacy-content h2 {
     font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 800;
@@ -187,6 +172,23 @@ ul { list-style: none; }
 }
 .lock-icon { color: #667eea; margin-bottom: 20px; }
 .privacy-card-text { font-size: 1.1rem; font-weight: 600; color: #1d1d1f; }
+
+/* === Text pages === */
+.hero-page { padding: 140px 0 56px; }
+.hero-page h1 { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 12px; }
+.hero-page .hero-sub { margin-bottom: 0; }
+.prose { max-width: 760px; margin: 0 auto; padding: 56px 24px 100px; }
+.prose h2 { font-size: 1.4rem; font-weight: 700; letter-spacing: -0.01em; margin: 44px 0 12px; }
+.prose h2:first-child { margin-top: 0; }
+.prose h3 { font-size: 1.05rem; font-weight: 700; margin: 28px 0 6px; }
+.prose p, .prose li { color: #3a3a3c; }
+.prose p { margin-bottom: 12px; }
+.prose ul, .prose ol { margin: 0 0 12px; padding-left: 1.25rem; }
+.prose ul { list-style: disc; }
+.prose li { padding: 3px 0; }
+.prose a { color: #007aff; }
+.prose a:hover { text-decoration: underline; }
+.prose .updated { font-size: 0.85rem; color: #6e6e73; margin-top: 44px; }
 
 /* === CTA === */
 .cta {
@@ -217,6 +219,7 @@ ul { list-style: none; }
 @media (max-width: 1024px) {
     .features-grid { grid-template-columns: repeat(2, 1fr); }
     .model-tiers { grid-template-columns: 1fr; max-width: 480px; margin: 0 auto; }
+    .model-tiers-two { max-width: 560px; }
     .tier-featured { transform: none; }
     .privacy-grid { grid-template-columns: 1fr; }
     .privacy-visual { order: -1; }
@@ -237,7 +240,6 @@ ul { list-style: none; }
     .hero-stats { flex-direction: column; gap: 16px; }
     .hero-actions { flex-direction: column; align-items: center; }
     .footer-grid { grid-template-columns: 1fr; gap: 32px; }
-    .screenshot-item img { width: 220px; }
 }
 
 /* === Reduced Motion === */
@@ -268,12 +270,13 @@ ul { list-style: none; }
     .tier li { color: #a1a1a6; border-color: rgba(255,255,255,0.06); }
     .tier li strong { color: #f5f5f7; }
     .tier-device { border-color: rgba(255,255,255,0.06); }
-    .screenshots { background: #000; }
-    .privacy-section { background: #111; }
     .privacy-content h2 { color: #f5f5f7; }
     .privacy-card { background: linear-gradient(135deg, #667eea15, #764ba215); border-color: rgba(102,126,234,0.2); }
     .privacy-card-text { color: #f5f5f7; }
     .footer { border-color: rgba(255,255,255,0.06); }
     .footer-bottom { border-color: rgba(255,255,255,0.06); }
     .section-header h2 { color: #f5f5f7; }
+    .prose p, .prose li { color: #a1a1a6; }
+    .prose h2, .prose h3 { color: #f5f5f7; }
+    .prose a { color: #4da3ff; }
 }
