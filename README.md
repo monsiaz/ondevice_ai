@@ -21,6 +21,8 @@ This repository hosts the app's website only. It does not contain the source cod
 | `choices.html` | How to delete what the app stores |
 | `LICENSES.md` | Open source software used by the app |
 
+The site is plain HTML, CSS and JavaScript, with no build step. `style.css` holds the shared styles and `home.css` the home page. `script.js` draws the line that runs through each page, using `line-path.js` to build its path and the GSAP files in `vendor/gsap/` to animate it. `assets/` holds the logo, the icons and the social image. Run the tests of the path builder with `node --test line-path.test.mjs`.
+
 ## Contact
 
 Simon Azoulay, [@SimonAzoulayFr](https://x.com/SimonAzoulayFr) on X.

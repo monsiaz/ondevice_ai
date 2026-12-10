@@ -1,119 +1,114 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Privacy policy of OnDeviceAI. The app generates every answer on the device and uses the network only to download a model from Hugging Face when you ask for it.">
-    <title>OnDeviceAI: Privacy Policy</title>
-    <link rel="icon" type="image/png" href="logo.png">
-    <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OnDeviceAI: Privacy Policy</title>
+<meta name="description" content="Privacy policy of OnDeviceAI. The app generates every answer on the device and uses the network only to download a model from Hugging Face when you ask for it.">
+<meta name="author" content="Simon Azoulay">
+<meta name="theme-color" content="#f5f1ea" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#14120f" media="(prefers-color-scheme: dark)">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OnDeviceAI">
+<meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/privacy.html">
+<meta property="og:title" content="OnDeviceAI: Privacy Policy">
+<meta property="og:description" content="Privacy policy of OnDeviceAI. The app generates every answer on the device and uses the network only to download a model from Hugging Face when you ask for it.">
+<meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/assets/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The OnDeviceAI logo: a figure drawn with one line, standing on a baseline, above the word OnDeviceAI.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@SimonAzoulayFr">
+<link rel="icon" type="image/png" href="assets/favicon.png">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){var r=document.documentElement;if(!r.classList.contains('line-on'))r.classList.remove('js')},4000)</script>
+<script src="vendor/gsap/gsap.min.js" defer></script>
+<script src="vendor/gsap/ScrollTrigger.min.js" defer></script>
+<script src="vendor/gsap/DrawSVGPlugin.min.js" defer></script>
+<script type="module" src="script.js"></script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 
-<a href="#main" class="skip-link">Skip to main content</a>
-
-<nav class="nav" aria-label="Main navigation">
-    <div class="nav-inner">
-        <a href="index.html" class="nav-brand">
-            <img src="logo.png" alt="" width="32" height="32" class="nav-logo-img">
-            <span>OnDeviceAI</span>
-        </a>
-        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
-        <ul class="nav-links">
-            <li><a href="index.html#features">Features</a></li>
-            <li><a href="index.html#models">Models</a></li>
-            <li><a href="privacy.html">Privacy</a></li>
-            <li><a href="support.html">Support</a></li>
-        </ul>
-    </div>
-</nav>
+<header class="masthead wrap">
+  <a class="brand" href="index.html" aria-label="OnDeviceAI, home">
+    <svg viewBox="0 0 2868 536" aria-hidden="true"><use href="assets/logo.svg#lockup"/></svg>
+  </a>
+  <nav aria-label="Main">
+    <ul>
+      <li><a href="index.html#models">Models</a></li>
+      <li><a href="privacy.html" aria-current="page">Privacy</a></li>
+      <li><a href="support.html">Support</a></li>
+    </ul>
+  </nav>
+</header>
 
 <main id="main">
 
-<section class="hero hero-page">
-    <div class="container">
-        <h1>Privacy Policy</h1>
-        <p class="hero-sub">What OnDeviceAI stores, where it stores it, and the one case where the app uses the network.</p>
-    </div>
-</section>
+<div class="page-head wrap">
+  <h1 data-reveal>Privacy Policy</h1>
+  <p class="lede" data-reveal>What OnDeviceAI stores, where it stores it, and the one case where the app uses the network.</p>
+</div>
 
-<div class="prose">
-    <h2>Summary</h2>
-    <p>OnDeviceAI generates every answer on your device. Your messages and the replies stay there. The app has no account, no analytics, no tracking and no advertising.</p>
+<div class="run run--rule" aria-hidden="true"></div>
 
-    <h2>What stays on your device</h2>
-    <ul>
-        <li><strong>Your conversations.</strong> The app stores them on the device so you can reopen them. You can delete one conversation or all of them in the app.</li>
-        <li><strong>Your settings.</strong> The selected model, the appearance and your custom instructions.</li>
-        <li><strong>Models you download.</strong> The app keeps them in its own storage, and you can delete them in the app.</li>
-    </ul>
+<div class="prose wrap" data-reveal>
+  <h2>Summary</h2>
+  <p>OnDeviceAI generates every answer on your device. Your messages and the replies stay there. The app has no account, no analytics, no tracking and no advertising.</p>
 
-    <h2>When the app uses the network</h2>
-    <p>The app connects to the internet for one purpose: to download a model from Hugging Face, and only when you ask for it.</p>
-    <ul>
-        <li>The request tells Hugging Face which model file you want. It carries the usual technical information of any internet connection, such as your IP address.</li>
-        <li>The request contains none of your conversations.</li>
-        <li>Once a model is on your device, chatting needs no connection.</li>
-    </ul>
-    <p>Hugging Face is the only third party the app contacts. The <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Hugging Face privacy policy</a> describes how it handles that request.</p>
+  <h2>What stays on your device</h2>
+  <ul>
+      <li><strong>Your conversations.</strong> The app stores them on the device so you can reopen them. You can delete one conversation or all of them in the app.</li>
+      <li><strong>Your settings.</strong> The selected model, the appearance and your custom instructions.</li>
+      <li><strong>Models you download.</strong> The app keeps them in its own storage, and you can delete them in the app.</li>
+  </ul>
 
-    <h2>What the app does not do</h2>
-    <ul>
-        <li>It does not ask you to create an account.</li>
-        <li>It contains no analytics, no tracking and no advertising.</li>
-        <li>It does not send your conversations to the developer or to any third party.</li>
-    </ul>
+  <h2>When the app uses the network</h2>
+  <p>The app connects to the internet for one purpose: to download a model from Hugging Face, and only when you ask for it.</p>
+  <ul>
+      <li>The request tells Hugging Face which model file you want. It carries the usual technical information of any internet connection, such as your IP address.</li>
+      <li>The request contains none of your conversations.</li>
+      <li>Once a model is on your device, chatting needs no connection.</li>
+  </ul>
+  <p>Hugging Face is the only third party the app contacts. The <a href="https://huggingface.co/privacy" target="_blank" rel="noopener">Hugging Face privacy policy</a> describes how it handles that request.</p>
 
-    <h2>Apple Intelligence</h2>
-    <p>When you choose Apple Intelligence, the model Apple built into your device produces the reply. Apple's own terms and privacy information for Apple Intelligence apply to it.</p>
+  <h2>What the app does not do</h2>
+  <ul>
+      <li>It does not ask you to create an account.</li>
+      <li>It contains no analytics, no tracking and no advertising.</li>
+      <li>It does not send your conversations to the developer or to any third party.</li>
+  </ul>
 
-    <h2>Deleting your data</h2>
-    <p>Delete conversations from History or from Settings. Delete downloaded models from the Models screen. Deleting the app removes everything it stored. <a href="choices.html">Your Choices</a> lists each step.</p>
+  <h2>Apple Intelligence</h2>
+  <p>When you choose Apple Intelligence, the model Apple built into your device produces the reply. Apple's own terms and privacy information for Apple Intelligence apply to it.</p>
 
-    <h2>This website</h2>
-    <p>This website is a set of static pages hosted on GitHub Pages. The pages set no cookies and load no analytics script. As with any website, the host receives the technical information of your connection, such as your IP address.</p>
+  <h2>Deleting your data</h2>
+  <p>Delete conversations from History or from Settings. Delete downloaded models from the Models screen. Deleting the app removes everything it stored. <a href="choices.html">Your Choices</a> lists each step.</p>
 
-    <h2>Contact</h2>
-    <p>Simon Azoulay, developer of OnDeviceAI. For a question about privacy, write to <a href="https://x.com/SimonAzoulayFr" target="_blank" rel="noopener">@SimonAzoulayFr on X</a>.</p>
+  <h2>This website</h2>
+  <p>This website is a set of static pages hosted on GitHub Pages. The pages set no cookies and load no analytics script. As with any website, the host receives the technical information of your connection, such as your IP address.</p>
 
-    <p class="updated">Last updated: 10 December 2026</p>
+  <h2>Contact</h2>
+  <p>Simon Azoulay, developer of OnDeviceAI. For a question about privacy, write to <a href="mailto:simon.azoulay.pro@gmail.com">simon.azoulay.pro@gmail.com</a>, or to <a href="https://x.com/SimonAzoulayFr" target="_blank" rel="noopener">@SimonAzoulayFr on X</a>.</p>
+
+  <p class="updated">Last updated: 10 December 2026</p>
 </div>
 
 </main>
 
-<footer class="footer">
-    <div class="container">
-        <div class="footer-grid">
-            <div class="footer-brand">
-                <img src="logo.png" alt="" width="40" height="40">
-                <p>Private chat for iPhone,<br>running on the device.</p>
-            </div>
-            <div class="footer-links">
-                <h4>Product</h4>
-                <a href="index.html#features">Features</a>
-                <a href="index.html#models">Models</a>
-                <a href="index.html#privacy">Privacy</a>
-            </div>
-            <div class="footer-links">
-                <h4>Legal</h4>
-                <a href="privacy.html">Privacy Policy</a>
-                <a href="choices.html">Your Choices</a>
-                <a href="https://github.com/monsiaz/ondevice_ai/blob/main/LICENSES.md" target="_blank" rel="noopener">Licences</a>
-            </div>
-            <div class="footer-links">
-                <h4>Help</h4>
-                <a href="support.html">Support</a>
-                <a href="https://x.com/SimonAzoulayFr" target="_blank" rel="noopener">X / Twitter</a>
-            </div>
-        </div>
-        <div class="footer-bottom">
-            <p>&copy; 2026 Simon Azoulay. All rights reserved.</p>
-        </div>
-    </div>
+<div class="run run--end" aria-hidden="true"></div>
+
+<footer class="colophon wrap">
+  <p>Private chat for iPhone, running on the device. &copy; 2026 Simon Azoulay. All rights reserved.</p>
+  <ul>
+    <li><a href="privacy.html">Privacy policy</a></li>
+    <li><a href="choices.html">Your choices</a></li>
+    <li><a href="support.html">Support</a></li>
+    <li><a href="https://github.com/monsiaz/ondevice_ai/blob/main/LICENSES.md">Licences</a></li>
+    <li><a href="https://x.com/SimonAzoulayFr">X</a></li>
+  </ul>
 </footer>
 
-<script src="script.js"></script>
 </body>
 </html>
