@@ -31,3 +31,7 @@ Build/
 Pods/
 Carthage/
 .wrangler/
+
+# Python
+__pycache__/
+*.pyc
