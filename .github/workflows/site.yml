@@ -1,0 +1,22 @@
+name: Website
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  site:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.9"
+      - run: python3 site/build.py
+      - name: The committed pages are the ones the generator builds
+        run: git diff --exit-code
+      - run: python3 -m unittest discover -s site/tests

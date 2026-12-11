@@ -1,0 +1,81 @@
+{
+  "versions": [
+    {
+      "version": "2.1",
+      "models": "all",
+      "languages": [
+        "en",
+        "fr",
+        "es",
+        "de",
+        "it",
+        "pt-BR",
+        "nl",
+        "ja",
+        "ko",
+        "zh-Hans"
+      ],
+      "notes": {
+        "en": [
+          "A larger model library, with what each model is good at and what your device can run.",
+          "Attach a file, a PDF or a photo, read on your device.",
+          "Tables, lists and code blocks are laid out properly.",
+          "Edit a message, regenerate, copy, share, export as Markdown or PDF.",
+          "Actions for Shortcuts and Siri.",
+          "Face ID lock and ephemeral chats.",
+          "Downloads continue in the background and resume.",
+          "Listen to an answer read aloud.",
+          "New settings, a short introduction at first launch, six more languages."
+        ],
+        "fr": [
+          "Une bibliothèque de modèles plus large, avec ce que chaque modèle fait bien et ce que votre appareil peut faire tourner.",
+          "Joignez un fichier, un PDF ou une photo, lus sur l'appareil.",
+          "Tableaux, listes et blocs de code bien mis en page.",
+          "Modifier un message, régénérer, copier, partager, exporter en Markdown ou PDF.",
+          "Actions pour Raccourcis et Siri.",
+          "Verrouillage Face ID et conversations éphémères.",
+          "Téléchargements en arrière-plan, avec reprise.",
+          "Écoutez une réponse lue à voix haute.",
+          "Nouveaux réglages, courte introduction au premier lancement, six langues de plus."
+        ]
+      },
+      "notesSource": "App Store listing prepared for the version"
+    },
+    {
+      "version": "2.0",
+      "date": "2026-12-11",
+      "models": [
+        "mlx-community/Llama-3.2-1B-Instruct-4bit",
+        "mlx-community/Qwen3-1.7B-4bit",
+        "mlx-community/Qwen3.5-2B-4bit",
+        "mlx-community/SmolLM3-3B-4bit",
+        "mlx-community/Llama-3.2-3B-Instruct-4bit",
+        "mlx-community/Qwen3-4B-4bit",
+        "mlx-community/gemma-3n-E2B-it-lm-4bit"
+      ],
+      "languages": [
+        "en",
+        "fr",
+        "es",
+        "de"
+      ],
+      "notes": {
+        "en": [
+          "The app has been rewritten.",
+          "Open models now really run on the device, with a verified catalogue and the size of each download shown.",
+          "Apple Intelligence is available on compatible devices.",
+          "New interface, searchable history, formatted answers.",
+          "The app points out the model recommended for your device."
+        ],
+        "fr": [
+          "The app has been rewritten.",
+          "Open models now really run on the device, with a verified catalogue and the size of each download shown.",
+          "Apple Intelligence is available on compatible devices.",
+          "New interface, searchable history, formatted answers.",
+          "The app points out the model recommended for your device."
+        ]
+      },
+      "notesSource": "App Store release notes, read 2026-12-11"
+    }
+  ]
+}

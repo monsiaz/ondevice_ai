@@ -33,7 +33,8 @@ This repository holds the website, the public model data, the documentation and 
 
 | Path | Content | Open |
 |---|---|---|
-| `index.html`, `privacy.html`, `support.html`, `choices.html`, `assets/`, `vendor/` | The website, served by GitHub Pages | yes |
+| [`site/`](site/README.md) | The generator of the website, its content files in English and French, and its tests | yes |
+| `en/`, `fr/`, `assets/`, `index.html`, `sitemap.xml` and the other files at the root | The built website, served by GitHub Pages. Do not edit by hand: run `python3 site/build.py` | yes |
 | [`data/`](data/README.md) | The catalog of models and devices the app reads, the questions of the quality check, and how each figure was obtained | yes |
 | [`Packages/OnDeviceAICore/`](Packages/OnDeviceAICore/README.md) | Swift package: the contract between the app and its engines, catalog decoding and validation, the download state machine, the conversation store, with their tests | yes |
 | [`scripts/`](scripts) | `validate-catalog.py` checks the data; `check-strings.py` checks that every language of a String Catalog is complete | yes |
@@ -47,10 +48,10 @@ No licence file is attached to this repository. The app is © Simon Azoulay, all
 ```sh
 python3 scripts/validate-catalog.py
 swift test --package-path Packages/OnDeviceAICore
-node --test line-path.test.mjs
+python3 site/build.py && python3 -m unittest discover -s site/tests
 ```
 
-The first two run on every pull request. The Swift package needs Swift 6.2 or later and macOS 26.
+All three run on every pull request. The Swift package needs Swift 6.2 or later and macOS 26.
 
 ## Contributing and contact
 

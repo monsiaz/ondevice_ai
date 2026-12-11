@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MLX et GGUF sur iPhone : deux formats de modèle | OnDeviceAI</title>
+<meta name="description" content="MLX et GGUF sont deux façons de préparer un modèle de langage pour un appareil. Ce que chacun désigne, et le format qu&#x27;utilise OnDeviceAI sur iPhone.">
+<link rel="canonical" href="https://monsiaz.github.io/ondevice_ai/fr/guides/mlx-et-gguf/">
+<link rel="alternate" hreflang="en" href="https://monsiaz.github.io/ondevice_ai/en/guides/mlx-and-gguf/">
+<link rel="alternate" hreflang="fr" href="https://monsiaz.github.io/ondevice_ai/fr/guides/mlx-et-gguf/">
+<link rel="alternate" hreflang="x-default" href="https://monsiaz.github.io/ondevice_ai/en/guides/mlx-and-gguf/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OnDeviceAI">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/fr/guides/mlx-et-gguf/">
+<meta property="og:title" content="MLX et GGUF sur iPhone : deux formats de modèle | OnDeviceAI">
+<meta property="og:description" content="MLX et GGUF sont deux façons de préparer un modèle de langage pour un appareil. Ce que chacun désigne, et le format qu&#x27;utilise OnDeviceAI sur iPhone.">
+<meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/assets/og-guides-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un personnage tracé d&#x27;un seul trait, debout sur une ligne de sol, à côté du nom OnDeviceAI.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDF3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1226" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/ondevice_ai/assets/favicon.png">
+<link rel="apple-touch-icon" href="/ondevice_ai/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/ondevice_ai/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OnDeviceAI", "item": "https://monsiaz.github.io/ondevice_ai/fr/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://monsiaz.github.io/ondevice_ai/fr/guides/"}, {"@type": "ListItem", "position": 3, "name": "Quel format de modèle tourne sur un iPhone ?", "item": "https://monsiaz.github.io/ondevice_ai/fr/guides/mlx-et-gguf/"}]}, {"@type": "Article", "headline": "Quel format de modèle tourne sur un iPhone ?", "description": "MLX et GGUF sont deux façons de préparer un modèle de langage pour un appareil. Ce que chacun désigne, et le format qu'utilise OnDeviceAI sur iPhone.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "fr", "author": {"@type": "Person", "name": "Simon Azoulay"}, "mainEntityOfPage": "https://monsiaz.github.io/ondevice_ai/fr/guides/mlx-et-gguf/", "image": "https://monsiaz.github.io/ondevice_ai/assets/og-guides-fr.png"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Puis-je ouvrir un fichier GGUF dans OnDeviceAI ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. L'app ne charge que les modèles MLX de sa liste."}}, {"@type": "Question", "name": "MLX fonctionne-t-il sur tous les iPhone ?", "acceptedAnswer": {"@type": "Answer", "text": "OnDeviceAI demande iOS 26. Au-delà, c'est la mémoire de l'appareil qui décide des modèles possibles : voir ce que votre iPhone peut faire tourner."}}]}]}</script>
+</head>
+<body class="guide">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<a class="brand" href="/ondevice_ai/fr/">OnDeviceAI</a>
+<nav aria-label="Rubriques"><ul><li><a href="/ondevice_ai/fr/fonctionnalites/">Fonctions</a></li><li><a href="/ondevice_ai/fr/modeles/">Modèles</a></li><li><a href="/ondevice_ai/fr/appareils/iphone/">Appareils</a></li><li><a href="/ondevice_ai/fr/guides/" aria-current="true">Guides</a></li></ul></nav>
+<details class="lang"><summary aria-label="Langue">Français</summary><ul><li><a href="/ondevice_ai/en/guides/mlx-and-gguf/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/guides/mlx-et-gguf/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul></details>
+</header>
+<main id="main">
+<nav class="crumbs" aria-label="Vous êtes ici"><ol><li><a href="/ondevice_ai/fr/">OnDeviceAI</a></li><li><a href="/ondevice_ai/fr/guides/">Guides</a></li><li aria-current="page">Quel format de modèle tourne sur un iPhone ?</li></ol></nav>
+<div class="title"><h1>Quel format de modèle tourne sur un iPhone ?</h1><img class="mark" src="/ondevice_ai/assets/mark.svg" width="84" height="70" alt=""></div>
+
+<div class="body">
+<p>Quand un éditeur publie un modèle de langage, il fournit des poids, c'est-à-dire les nombres appris pendant l'entraînement. Pour les faire tourner sur un téléphone, il faut les convertir dans un format qu'un moteur sait lire. Deux noms reviennent sans cesse : MLX et GGUF.</p>
+<h2 id="mlx">MLX</h2>
+<p>MLX est une bibliothèque de calcul écrite par Apple pour ses propres puces. Elle tire parti de la mémoire unifiée des iPhone, iPad et Mac, où le processeur et la puce graphique partagent le même espace. Un « modèle MLX » est un modèle dont les poids ont été convertis pour elle, en général rangés dans des fichiers safetensors accompagnés de fichiers de configuration.</p>
+<p>Sur Hugging Face, la plupart de ces conversions sont publiées par la communauté MLX. Ce sont elles qu'OnDeviceAI télécharge.</p>
+<h2 id="gguf">GGUF</h2>
+<p>GGUF est un format de fichier né autour du projet llama.cpp. Un fichier unique contient les poids et ce qu'il faut pour les lire. Il est très répandu parce que llama.cpp tourne sur beaucoup de systèmes.</p>
+<h2 id="la-quantification-commune-aux-deux">La quantification, commune aux deux</h2>
+<p>Dans les deux cas, les poids sont presque toujours quantifiés : chaque nombre est stocké avec moins de bits que dans le modèle d'origine. Le fichier devient plus petit et tient dans la mémoire d'un téléphone, au prix d'une légère perte de précision. Tous les modèles de notre catalogue sont des conversions en 4 bits. Le <a href="/ondevice_ai/fr/glossaire/">glossaire</a> revient sur ce terme.</p>
+<h2 id="ce-qu-utilise-ondeviceai">Ce qu'utilise OnDeviceAI</h2>
+<p>L'app fait tourner des conversions MLX, et uniquement celles de sa propre liste : 7 modèles dans la version 2.0, soit Llama 3.2 1B, Qwen3 1.7B, SmolLM3 3B, Qwen3.5 2B, Llama 3.2 3B, Qwen3 4B et Gemma 3n E2B. Chacun a été essayé avant d'être proposé, et sa taille de téléchargement est affichée.</p>
+<p>L'app n'importe pas de fichier GGUF, ni de modèle pris ailleurs. C'est un choix : une liste courte et vérifiée, où l'app sait dire ce que votre appareil peut charger, plutôt qu'un sélecteur de fichiers où tout peut arriver. Si vous cherchez à charger vos propres fichiers, ce n'est pas l'outil qu'il vous faut.</p>
+<h2 id="lequel-est-le-plus-rapide">Lequel est le plus rapide ?</h2>
+<p>Nous ne le savons pas, et nous ne l'affirmerons pas. Nous n'avons pas comparé les deux moteurs sur un même iPhone. Les vitesses que nous citons sur les pages modèle viennent de mesures faites avec MLX, par nous sur un Mac ou par d'autres sur des iPhone nommés, avec leur source. Les chiffres publiés pour d'autres moteurs ne se mettent pas sur la même ligne : nous les avons lus, pas repris.</p>
+<h2 id="faut-il-s-en-soucier">Faut-il s'en soucier ?</h2>
+<p>Pour utiliser l'app, non. Vous choisissez un modèle dans la <a href="/ondevice_ai/fr/fonctionnalites/bibliotheque-de-modeles/">bibliothèque</a>, vous le téléchargez, vous écrivez. Le format reste sous le capot. Il devient utile à connaître si vous lisez la page d'un modèle sur Hugging Face et que vous vous demandez pourquoi il existe en plusieurs versions : ce sont des conversions du même modèle pour des moteurs différents.</p>
+<p>Pour vous lancer, suivez le guide <a href="/ondevice_ai/fr/guides/llm-sur-iphone/">faire tourner un LLM sur iPhone</a>, ou parcourez <a href="/ondevice_ai/fr/modeles/">les modèles</a>.</p>
+<h3 class="question" id="puis-je-ouvrir-un-fichier-gguf-dans-ondeviceai">Puis-je ouvrir un fichier GGUF dans OnDeviceAI ?</h3>
+<p>Non. L'app ne charge que les modèles MLX de sa liste.</p>
+<h3 class="question" id="mlx-fonctionne-t-il-sur-tous-les-iphone">MLX fonctionne-t-il sur tous les iPhone ?</h3>
+<p>OnDeviceAI demande iOS 26. Au-delà, c'est la mémoire de l'appareil qui décide des modèles possibles : voir <a href="/ondevice_ai/fr/appareils/iphone/">ce que votre iPhone peut faire tourner</a>.</p>
+<aside class="related"><h2>À lire ensuite</h2><ul class="links"><li><a href="/ondevice_ai/fr/glossaire/">Glossaire</a></li><li><a href="/ondevice_ai/fr/guides/llm-sur-iphone/">Un modèle de langage sur votre iPhone, étape par étape</a></li><li><a href="/ondevice_ai/fr/fonctionnalites/bibliotheque-de-modeles/">Choisissez un modèle à la mesure de votre appareil</a></li><li><a href="/ondevice_ai/fr/guides/licences-des-modeles/">Ce que la licence d'un modèle vous autorise à faire</a></li></ul></aside>
+<p class="updated">Mis à jour le 11 décembre 2026</p>
+</div>
+</main>
+<footer class="bottom">
+<nav aria-label="Autres pages"><ul><li><a href="/ondevice_ai/fr/comparatifs/">Comparatifs</a></li><li><a href="/ondevice_ai/fr/glossaire/">Glossaire</a></li><li><a href="/ondevice_ai/fr/nouveautes/">Nouveautés</a></li><li><a href="/ondevice_ai/fr/assistance/">Assistance</a></li><li><a href="/ondevice_ai/fr/confidentialite/">Confidentialité</a></li><li><a href="/ondevice_ai/fr/conditions/">Conditions</a></li></ul></nav>
+<ul class="langs"><li><a href="/ondevice_ai/en/guides/mlx-and-gguf/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/guides/mlx-et-gguf/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul>
+<ul class="meta"><li><a href="/ondevice_ai/sitemap.xml">Plan du site</a></li><li><a href="https://github.com/monsiaz/ondevice_ai" rel="noopener">Sources et données sur GitHub</a></li><li><a href="https://apps.apple.com/app/ondeviceai/id6753147230" rel="noopener">App Store</a></li></ul>
+<p>© 2026 Simon Azoulay. Ces pages ne déposent aucun cookie et ne chargent aucun script de mesure d'audience.</p>
+<p>iPhone, iPad et Apple Intelligence sont des marques d'Apple Inc. Les noms de modèles et d'apps appartiennent à leurs propriétaires. OnDeviceAI n'est affiliée à aucun d'eux.</p>
+</footer>
+</body>
+</html>

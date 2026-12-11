@@ -1,0 +1,70 @@
+{
+  "catalog.gemma_3n_e2b.summary": {
+    "en": "Google's model designed for phones: careful, accurate answers.",
+    "fr": "Le modèle de Google conçu pour les téléphones : des réponses soignées et justes."
+  },
+  "catalog.gemma_3n_e4b.summary": {
+    "en": "The best score in our check: Google's larger phone model, for devices with the most memory.",
+    "fr": "Le meilleur score de notre test : le plus grand modèle de Google pour téléphones, pour les appareils qui ont le plus de mémoire."
+  },
+  "catalog.gemma_4_e2b.summary": {
+    "en": "Google's newest model for phones, under an open license: good everyday answers.",
+    "fr": "Le dernier modèle de Google pour téléphones, sous licence ouverte : de bonnes réponses au quotidien."
+  },
+  "catalog.granite_4_0_1b.summary": {
+    "en": "IBM's small model, made for work tasks such as summarizing a text or answering questions about it.",
+    "fr": "Le petit modèle d'IBM, conçu pour les tâches de travail : résumer un texte ou répondre à des questions dessus."
+  },
+  "catalog.granite_4_1_3b.summary": {
+    "en": "IBM's recent mid-size model: precise answers for summaries, analysis and work questions.",
+    "fr": "Le modèle récent de taille moyenne d'IBM : des réponses précises pour les résumés, l'analyse et les questions de travail."
+  },
+  "catalog.lfm2_350m.summary": {
+    "en": "The smallest model here: short, quick answers on older devices, with more mistakes than larger models.",
+    "fr": "Le plus petit modèle de la liste : des réponses courtes et rapides sur les appareils anciens, avec plus d'erreurs que les modèles plus grands."
+  },
+  "catalog.lfm2_5_1_2b.summary": {
+    "en": "A good balance for older phones: quick, and reliable on everyday questions in several languages.",
+    "fr": "Un bon équilibre pour les téléphones plus anciens : rapide, et fiable sur les questions du quotidien dans plusieurs langues."
+  },
+  "catalog.llama_3_2_1b.summary": {
+    "en": "Meta's small assistant: everyday questions and short writing on little memory.",
+    "fr": "Le petit assistant de Meta : questions du quotidien et textes courts avec peu de mémoire."
+  },
+  "catalog.llama_3_2_3b.summary": {
+    "en": "Meta's mid-size assistant: one of the most reliable in our check for questions, writing and reasoning.",
+    "fr": "L'assistant de taille moyenne de Meta : l'un des plus fiables de notre test pour les questions, la rédaction et le raisonnement."
+  },
+  "catalog.ministral_3_3b.summary": {
+    "en": "From the French company Mistral AI: a mid-size assistant at ease in European languages.",
+    "fr": "De l'entreprise française Mistral AI : un assistant de taille moyenne, à l'aise dans les langues européennes."
+  },
+  "catalog.qwen2_5_coder_1_5b.summary": {
+    "en": "Trained to write, explain and fix code.",
+    "fr": "Entraîné pour écrire, expliquer et corriger du code."
+  },
+  "catalog.qwen3_1_7b.summary": {
+    "en": "A compact all-rounder from Alibaba for everyday questions and short writing.",
+    "fr": "Un modèle compact et polyvalent d'Alibaba, pour les questions du quotidien et les textes courts."
+  },
+  "catalog.qwen3_4b.summary": {
+    "en": "A larger Qwen model for longer, more demanding questions on recent devices.",
+    "fr": "Un modèle Qwen plus grand, pour les questions plus longues et plus exigeantes sur les appareils récents."
+  },
+  "catalog.qwen3_5_0_8b.summary": {
+    "en": "A very small assistant under an open license, for simple questions on devices with little memory.",
+    "fr": "Un tout petit assistant sous licence ouverte, pour les questions simples sur les appareils qui ont peu de mémoire."
+  },
+  "catalog.qwen3_5_2b.summary": {
+    "en": "Alibaba's recent small assistant: good answers for a moderate size.",
+    "fr": "Le petit assistant récent d'Alibaba : de bonnes réponses pour une taille modérée."
+  },
+  "catalog.qwen3_5_4b.summary": {
+    "en": "Alibaba's newest mid-size model: detailed answers, for recent devices with plenty of memory.",
+    "fr": "Le dernier modèle de taille moyenne d'Alibaba : des réponses détaillées, pour les appareils récents qui ont beaucoup de mémoire."
+  },
+  "catalog.smollm3_3b.summary": {
+    "en": "An open assistant from Hugging Face that handles several languages and step-by-step questions well.",
+    "fr": "Un assistant ouvert de Hugging Face, à l'aise dans plusieurs langues et sur les questions à résoudre pas à pas."
+  }
+}

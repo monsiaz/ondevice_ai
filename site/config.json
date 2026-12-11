@@ -1,0 +1,14 @@
+{
+  "base": "https://monsiaz.github.io/ondevice_ai",
+  "siteName": "OnDeviceAI",
+  "appStoreId": "6753147230",
+  "appStoreUrl": "https://apps.apple.com/app/ondeviceai/id6753147230",
+  "author": "Simon Azoulay",
+  "contactEmail": "simon.azoulay.pro@gmail.com",
+  "repository": "https://github.com/monsiaz/ondevice_ai",
+  "languages": [
+    {"code": "en", "hreflang": "en", "name": "English", "ogLocale": "en_US"},
+    {"code": "fr", "hreflang": "fr", "name": "Français", "ogLocale": "fr_FR"}
+  ],
+  "defaultLanguage": "en"
+}

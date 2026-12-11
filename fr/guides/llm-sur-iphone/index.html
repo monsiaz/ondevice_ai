@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faire tourner un LLM sur iPhone, en local | OnDeviceAI</title>
+<meta name="description" content="Comment installer et utiliser un LLM local sur iPhone : la version d&#x27;iOS requise, la mémoire nécessaire, le téléchargement du modèle et la première question.">
+<link rel="canonical" href="https://monsiaz.github.io/ondevice_ai/fr/guides/llm-sur-iphone/">
+<link rel="alternate" hreflang="en" href="https://monsiaz.github.io/ondevice_ai/en/guides/run-llm-on-iphone/">
+<link rel="alternate" hreflang="fr" href="https://monsiaz.github.io/ondevice_ai/fr/guides/llm-sur-iphone/">
+<link rel="alternate" hreflang="x-default" href="https://monsiaz.github.io/ondevice_ai/en/guides/run-llm-on-iphone/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OnDeviceAI">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/fr/guides/llm-sur-iphone/">
+<meta property="og:title" content="Faire tourner un LLM sur iPhone, en local | OnDeviceAI">
+<meta property="og:description" content="Comment installer et utiliser un LLM local sur iPhone : la version d&#x27;iOS requise, la mémoire nécessaire, le téléchargement du modèle et la première question.">
+<meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/assets/og-guides-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un personnage tracé d&#x27;un seul trait, debout sur une ligne de sol, à côté du nom OnDeviceAI.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDF3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1226" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/ondevice_ai/assets/favicon.png">
+<link rel="apple-touch-icon" href="/ondevice_ai/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/ondevice_ai/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OnDeviceAI", "item": "https://monsiaz.github.io/ondevice_ai/fr/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://monsiaz.github.io/ondevice_ai/fr/guides/"}, {"@type": "ListItem", "position": 3, "name": "Un modèle de langage sur votre iPhone, étape par étape", "item": "https://monsiaz.github.io/ondevice_ai/fr/guides/llm-sur-iphone/"}]}, {"@type": "Article", "headline": "Un modèle de langage sur votre iPhone, étape par étape", "description": "Comment installer et utiliser un LLM local sur iPhone : la version d'iOS requise, la mémoire nécessaire, le téléchargement du modèle et la première question.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "fr", "author": {"@type": "Person", "name": "Simon Azoulay"}, "mainEntityOfPage": "https://monsiaz.github.io/ondevice_ai/fr/guides/llm-sur-iphone/", "image": "https://monsiaz.github.io/ondevice_ai/assets/og-guides-fr.png"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Faut-il une connexion pour utiliser un LLM sur iPhone ?", "acceptedAnswer": {"@type": "Answer", "text": "Seulement pour télécharger le modèle. Ensuite, la discussion fonctionne sans internet, en avion par exemple."}}, {"@type": "Question", "name": "Puis-je installer plusieurs modèles ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, tant que vous avez la place. Vous passez de l'un à l'autre depuis le menu du modèle, et vous pouvez en supprimer un à tout moment pour libérer du stockage."}}, {"@type": "Question", "name": "Mon iPhone est-il assez récent ?", "acceptedAnswer": {"@type": "Answer", "text": "Il doit accepter iOS 26. Pour savoir quels modèles il peut faire tourner, consultez la page ce que votre iPhone peut faire tourner."}}]}]}</script>
+</head>
+<body class="guide">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<a class="brand" href="/ondevice_ai/fr/">OnDeviceAI</a>
+<nav aria-label="Rubriques"><ul><li><a href="/ondevice_ai/fr/fonctionnalites/">Fonctions</a></li><li><a href="/ondevice_ai/fr/modeles/">Modèles</a></li><li><a href="/ondevice_ai/fr/appareils/iphone/">Appareils</a></li><li><a href="/ondevice_ai/fr/guides/" aria-current="true">Guides</a></li></ul></nav>
+<details class="lang"><summary aria-label="Langue">Français</summary><ul><li><a href="/ondevice_ai/en/guides/run-llm-on-iphone/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/guides/llm-sur-iphone/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul></details>
+</header>
+<main id="main">
+<nav class="crumbs" aria-label="Vous êtes ici"><ol><li><a href="/ondevice_ai/fr/">OnDeviceAI</a></li><li><a href="/ondevice_ai/fr/guides/">Guides</a></li><li aria-current="page">Un modèle de langage sur votre iPhone, étape par étape</li></ol></nav>
+<div class="title"><h1>Un modèle de langage sur votre iPhone, étape par étape</h1><img class="mark" src="/ondevice_ai/assets/mark.svg" width="84" height="70" alt=""></div>
+
+<div class="body">
+<p>Un LLM, ou grand modèle de langage, est le programme qui écrit les réponses d'un assistant. On le croit réservé aux centres de données. Les plus petits tiennent pourtant dans la mémoire d'un iPhone et y tournent sans connexion. Voici comment en installer un avec OnDeviceAI.</p>
+<h2 id="ce-qu-il-vous-faut">Ce qu'il vous faut</h2>
+<ul><li>Un iPhone ou un iPad sous iOS 26 ou iPadOS 26.</li><li>De la place libre pour le modèle. La taille de chaque téléchargement est affichée avant de commencer : de 713 Mo à 2,54 Go dans la version 2.0.</li><li>Assez de mémoire vive. C'est elle qui décide, bien plus que la puce. Le guide sur <a href="/ondevice_ai/fr/guides/memoire-des-iphone/">la mémoire des iPhone</a> donne la valeur de chaque appareil.</li></ul>
+<p>L'app est gratuite et ne demande pas de compte.</p>
+<h2 id="si-votre-iphone-a-apple-intelligence">Si votre iPhone a Apple Intelligence</h2>
+<p>Vous n'avez rien à télécharger. Sur un appareil compatible où Apple Intelligence est activé, OnDeviceAI utilise le modèle déjà présent dans le système et vous pouvez écrire tout de suite. La liste des <a href="/ondevice_ai/fr/guides/apple-intelligence-appareils-compatibles/">appareils compatibles avec Apple Intelligence</a> vous dira si c'est votre cas.</p>
+<h2 id="telecharger-un-modele-ouvert">Télécharger un modèle ouvert</h2>
+<ol><li>Ouvrez l'app. Sur l'écran de discussion, touchez le nom du modèle, en haut.</li><li>Choisissez Gérer les modèles. L'app propose 7 modèles : Llama 3.2 1B, Qwen3 1.7B, SmolLM3 3B, Qwen3.5 2B, Llama 3.2 3B, Qwen3 4B et Gemma 3n E2B.</li><li>Regardez celui que l'app recommande pour votre appareil. Elle signale aussi les modèles qui demandent plus de mémoire que votre iPhone n'en a.</li><li>Touchez Télécharger. Les fichiers viennent de Hugging Face, la plateforme où les éditeurs publient leurs modèles. Préférez le Wi-Fi, certains modèles sont lourds.</li><li>Quand le téléchargement est terminé, touchez Utiliser.</li></ol>
+<p>C'est le seul moment où l'app se sert du réseau.</p>
+<h2 id="poser-la-premiere-question">Poser la première question</h2>
+<p>Revenez à la discussion et écrivez. La réponse s'affiche au fur et à mesure que le modèle l'écrit, et vous pouvez l'arrêter en cours de route. Le modèle tourne avec MLX, la bibliothèque de calcul d'Apple pour ses propres puces. Rien ne quitte l'appareil : vous pouvez couper le Wi-Fi et les données mobiles, la discussion continue.</p>
+<p>Pour commencer, un petit modèle suffit. <a href="/ondevice_ai/fr/modeles/llama-3-2-1b/">Llama 3.2 1B</a> pèse 713 Mo et demande 3 Go de mémoire. <a href="/ondevice_ai/fr/modeles/qwen3-1-7b/">Qwen3 1.7B</a> pèse 982 Mo. Si vous hésitez, le guide pour <a href="/ondevice_ai/fr/guides/meilleur-llm-pour-iphone/">choisir un modèle</a> détaille les critères.</p>
+<h2 id="ce-qu-il-faut-savoir-avant-de-s-y-fier">Ce qu'il faut savoir avant de s'y fier</h2>
+<p>Un modèle de cette taille se trompe plus souvent qu'un grand modèle hébergé sur un serveur. Il peut affirmer une chose fausse avec assurance. Vérifiez ce qui compte. Un appui long sur une réponse permet de la signaler au développeur par e-mail.</p>
+<p>Chaque modèle ne lit qu'une quantité limitée de texte à la fois. Quand une conversation devient trop longue, l'app le dit : ouvrez-en une nouvelle, l'ancienne reste dans l'historique.</p>
+<h3 class="question" id="faut-il-une-connexion-pour-utiliser-un-llm-sur-iphone">Faut-il une connexion pour utiliser un LLM sur iPhone ?</h3>
+<p>Seulement pour télécharger le modèle. Ensuite, la discussion fonctionne <a href="/ondevice_ai/fr/guides/ia-sans-internet/">sans internet</a>, en avion par exemple.</p>
+<h3 class="question" id="puis-je-installer-plusieurs-modeles">Puis-je installer plusieurs modèles ?</h3>
+<p>Oui, tant que vous avez la place. Vous passez de l'un à l'autre depuis le menu du modèle, et vous pouvez en supprimer un à tout moment pour libérer du stockage.</p>
+<h3 class="question" id="mon-iphone-est-il-assez-recent">Mon iPhone est-il assez récent ?</h3>
+<p>Il doit accepter iOS 26. Pour savoir quels modèles il peut faire tourner, consultez la page <a href="/ondevice_ai/fr/appareils/iphone/">ce que votre iPhone peut faire tourner</a>.</p>
+<aside class="related"><h2>À lire ensuite</h2><ul class="links"><li><a href="/ondevice_ai/fr/guides/meilleur-llm-pour-iphone/">Quel modèle télécharger sur votre iPhone ?</a></li><li><a href="/ondevice_ai/fr/guides/memoire-des-iphone/">La mémoire de chaque iPhone, et ce qu'elle permet de faire tourner</a></li><li><a href="/ondevice_ai/fr/fonctionnalites/bibliotheque-de-modeles/">Choisissez un modèle à la mesure de votre appareil</a></li><li><a href="/ondevice_ai/fr/appareils/iphone/">iPhone</a></li></ul></aside>
+<p class="updated">Mis à jour le 11 décembre 2026</p>
+</div>
+</main>
+<footer class="bottom">
+<nav aria-label="Autres pages"><ul><li><a href="/ondevice_ai/fr/comparatifs/">Comparatifs</a></li><li><a href="/ondevice_ai/fr/glossaire/">Glossaire</a></li><li><a href="/ondevice_ai/fr/nouveautes/">Nouveautés</a></li><li><a href="/ondevice_ai/fr/assistance/">Assistance</a></li><li><a href="/ondevice_ai/fr/confidentialite/">Confidentialité</a></li><li><a href="/ondevice_ai/fr/conditions/">Conditions</a></li></ul></nav>
+<ul class="langs"><li><a href="/ondevice_ai/en/guides/run-llm-on-iphone/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/guides/llm-sur-iphone/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul>
+<ul class="meta"><li><a href="/ondevice_ai/sitemap.xml">Plan du site</a></li><li><a href="https://github.com/monsiaz/ondevice_ai" rel="noopener">Sources et données sur GitHub</a></li><li><a href="https://apps.apple.com/app/ondeviceai/id6753147230" rel="noopener">App Store</a></li></ul>
+<p>© 2026 Simon Azoulay. Ces pages ne déposent aucun cookie et ne chargent aucun script de mesure d'audience.</p>
+<p>iPhone, iPad et Apple Intelligence sont des marques d'Apple Inc. Les noms de modèles et d'apps appartiennent à leurs propriétaires. OnDeviceAI n'est affiliée à aucun d'eux.</p>
+</footer>
+</body>
+</html>

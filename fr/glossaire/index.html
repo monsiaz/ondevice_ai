@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Glossaire de l'IA locale : LLM, MLX, quantification | OnDeviceAI</title>
+<meta name="description" content="Douze termes que l&#x27;on croise en faisant tourner un modèle de langage sur un iPhone, de LLM et MLX à fenêtre de contexte, chacun expliqué en quelques lignes.">
+<link rel="canonical" href="https://monsiaz.github.io/ondevice_ai/fr/glossaire/">
+<link rel="alternate" hreflang="en" href="https://monsiaz.github.io/ondevice_ai/en/glossary/">
+<link rel="alternate" hreflang="fr" href="https://monsiaz.github.io/ondevice_ai/fr/glossaire/">
+<link rel="alternate" hreflang="x-default" href="https://monsiaz.github.io/ondevice_ai/en/glossary/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OnDeviceAI">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/fr/glossaire/">
+<meta property="og:title" content="Glossaire de l&#x27;IA locale : LLM, MLX, quantification | OnDeviceAI">
+<meta property="og:description" content="Douze termes que l&#x27;on croise en faisant tourner un modèle de langage sur un iPhone, de LLM et MLX à fenêtre de contexte, chacun expliqué en quelques lignes.">
+<meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/assets/og-reference-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un personnage tracé d&#x27;un seul trait, debout sur une ligne de sol, à côté du nom OnDeviceAI.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDF3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1226" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/ondevice_ai/assets/favicon.png">
+<link rel="apple-touch-icon" href="/ondevice_ai/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/ondevice_ai/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OnDeviceAI", "item": "https://monsiaz.github.io/ondevice_ai/fr/"}, {"@type": "ListItem", "position": 2, "name": "Glossaire", "item": "https://monsiaz.github.io/ondevice_ai/fr/glossaire/"}]}]}</script>
+</head>
+<body class="reference">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<a class="brand" href="/ondevice_ai/fr/">OnDeviceAI</a>
+<nav aria-label="Rubriques"><ul><li><a href="/ondevice_ai/fr/fonctionnalites/">Fonctions</a></li><li><a href="/ondevice_ai/fr/modeles/">Modèles</a></li><li><a href="/ondevice_ai/fr/appareils/iphone/">Appareils</a></li><li><a href="/ondevice_ai/fr/guides/">Guides</a></li></ul></nav>
+<details class="lang"><summary aria-label="Langue">Français</summary><ul><li><a href="/ondevice_ai/en/glossary/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/glossaire/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul></details>
+</header>
+<main id="main">
+<nav class="crumbs" aria-label="Vous êtes ici"><ol><li><a href="/ondevice_ai/fr/">OnDeviceAI</a></li><li aria-current="page">Glossaire</li></ol></nav>
+<div class="title"><h1>Les mots de l'IA sur l'appareil</h1><img class="mark" src="/ondevice_ai/assets/mark.svg" width="84" height="70" alt=""></div>
+
+<div class="body">
+<p>Des définitions courtes, écrites pour qui veut utiliser un modèle sur un téléphone, pas en entraîner un. Chaque entrée renvoie à la page qui montre l'idée en situation.</p>
+<h2 id="llm">LLM</h2>
+<p>Un grand modèle de langage (large language model) est un programme qui écrit du texte en prédisant le morceau de phrase suivant, encore et encore. Il a lu énormément de texte pendant son entraînement et garde ce qu'il en a retenu sous forme de nombres, les poids. Le guide <a href="/ondevice_ai/fr/guides/llm-sur-iphone/">Un modèle de langage sur votre iPhone</a> montre comment en lancer un.</p>
+<h2 id="ia-sur-l-appareil">IA sur l'appareil</h2>
+<p>Un modèle qui tourne sur votre propre appareil plutôt que sur les serveurs d'une entreprise. Votre question ne quitte pas le téléphone, et la réponse n'a pas besoin de connexion. Voir <a href="/ondevice_ai/fr/guides/ia-sur-l-appareil/">L'IA sur l'appareil, expliquée avec un iPhone</a>.</p>
+<h2 id="mlx">MLX</h2>
+<p>La bibliothèque open source d'Apple pour faire tourner des modèles d'apprentissage automatique sur les puces Apple. OnDeviceAI s'en sert pour les modèles ouverts que vous téléchargez. La suite dans <a href="/ondevice_ai/fr/guides/mlx-et-gguf/">MLX et GGUF sur iPhone</a>.</p>
+<h2 id="gguf">GGUF</h2>
+<p>Un format de fichier pour les poids d'un modèle, utilisé par le projet llama.cpp et les apps qui reposent dessus. OnDeviceAI ne l'utilise pas : les modèles de son catalogue sont des conversions MLX. Le <a href="/ondevice_ai/fr/guides/mlx-et-gguf/">même guide</a> met les deux côte à côte.</p>
+<h2 id="quantification-4-bits">Quantification 4 bits</h2>
+<p>Enregistrer chaque poids d'un modèle sur moins de bits qu'à l'entraînement, ici quatre. Le fichier devient bien plus petit et tient dans la mémoire d'un téléphone, au prix d'une légère perte de précision. Tous les modèles du <a href="/ondevice_ai/fr/modeles/">catalogue</a> sont des versions 4 bits.</p>
+<h2 id="jetons-par-seconde">Jetons par seconde</h2>
+<p>Un jeton (token) est un morceau de mot, et un modèle écrit un jeton à la fois. Le nombre de jetons par seconde dit à quelle vitesse le texte apparaît. Chaque <a href="/ondevice_ai/fr/modeles/">page de modèle</a> donne les vitesses dont nous avons une source, et dit d'où elles viennent.</p>
+<h2 id="fenetre-de-contexte">Fenêtre de contexte</h2>
+<p>La quantité de texte qu'un modèle peut prendre en compte d'un coup : vos messages, ses réponses et vos instructions réunis. Elle se compte en jetons, 40 960 jetons pour Qwen3 1.7B par exemple. Quand une conversation la dépasse, l'app vous propose d'en commencer une nouvelle.</p>
+<h2 id="memoire-unifiee">Mémoire unifiée</h2>
+<p>Sur un iPhone, le processeur et la puce graphique partagent une seule réserve de mémoire, et le modèle doit y tenir à côté du système et de vos autres apps. C'est pourquoi la mémoire décide des modèles qu'un appareil peut faire tourner : Llama 3.2 1B demande 3 Go. Le guide <a href="/ondevice_ai/fr/guides/memoire-des-iphone/">La mémoire des iPhone, modèle par modèle</a> indique ce dont dispose chaque iPhone.</p>
+<h2 id="apple-intelligence">Apple Intelligence</h2>
+<p>L'ensemble des fonctions d'IA d'Apple, avec un modèle de langage intégré aux iPhone et iPad récents. OnDeviceAI peut discuter avec ce modèle, sans rien télécharger. Voir la <a href="/ondevice_ai/fr/fonctionnalites/apple-intelligence/">page Apple Intelligence</a> et la <a href="/ondevice_ai/fr/guides/apple-intelligence-appareils-compatibles/">liste des appareils compatibles</a>.</p>
+<h2 id="poids-ouverts">Poids ouverts</h2>
+<p>Un modèle dont les poids sont publiés : chacun peut télécharger le fichier et le faire tourner sur son propre matériel. Cela ne veut pas toujours dire open source au sens strict, c'est la licence qui dit ce que vous avez le droit d'en faire. La <a href="/ondevice_ai/fr/fonctionnalites/bibliotheque-de-modeles/">bibliothèque de modèles</a> ne propose que des modèles à poids ouverts.</p>
+<h2 id="licence-sous-conditions">Licence sous conditions</h2>
+<p>Une licence qui autorise l'usage d'un modèle en posant des conditions, par exemple une politique d'usage acceptable ou une limite à l'usage commercial. La Llama 3.2 Community License et les Gemma Terms of Use sont de ce type ; Apache 2.0 ne l'est pas. Le guide <a href="/ondevice_ai/fr/guides/licences-des-modeles/">Ce que la licence d'un modèle vous permet</a> les passe en revue.</p>
+<h2 id="erreur-d-un-modele">Erreur d'un modèle</h2>
+<p>Un modèle de langage peut affirmer une chose fausse avec aplomb, rater un calcul ou inventer une référence. C'est une propriété de la technique, pas le défaut d'une app en particulier. Vérifiez ce qui compte, et faites un appui long sur une réponse dans l'app pour la signaler. La <a href="/ondevice_ai/fr/assistance/">page d'assistance</a> en dit plus.</p>
+<aside class="related"><h2>À lire ensuite</h2><ul class="links"><li><a href="/ondevice_ai/fr/guides/ia-sur-l-appareil/">L'IA sur l'appareil, expliquée avec un iPhone</a></li><li><a href="/ondevice_ai/fr/guides/mlx-et-gguf/">Quel format de modèle tourne sur un iPhone ?</a></li><li><a href="/ondevice_ai/fr/guides/licences-des-modeles/">Ce que la licence d'un modèle vous autorise à faire</a></li></ul></aside>
+<p class="updated">Mis à jour le 11 décembre 2026</p>
+</div>
+</main>
+<footer class="bottom">
+<nav aria-label="Autres pages"><ul><li><a href="/ondevice_ai/fr/comparatifs/">Comparatifs</a></li><li><a href="/ondevice_ai/fr/glossaire/">Glossaire</a></li><li><a href="/ondevice_ai/fr/nouveautes/">Nouveautés</a></li><li><a href="/ondevice_ai/fr/assistance/">Assistance</a></li><li><a href="/ondevice_ai/fr/confidentialite/">Confidentialité</a></li><li><a href="/ondevice_ai/fr/conditions/">Conditions</a></li></ul></nav>
+<ul class="langs"><li><a href="/ondevice_ai/en/glossary/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/glossaire/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul>
+<ul class="meta"><li><a href="/ondevice_ai/sitemap.xml">Plan du site</a></li><li><a href="https://github.com/monsiaz/ondevice_ai" rel="noopener">Sources et données sur GitHub</a></li><li><a href="https://apps.apple.com/app/ondeviceai/id6753147230" rel="noopener">App Store</a></li></ul>
+<p>© 2026 Simon Azoulay. Ces pages ne déposent aucun cookie et ne chargent aucun script de mesure d'audience.</p>
+<p>iPhone, iPad et Apple Intelligence sont des marques d'Apple Inc. Les noms de modèles et d'apps appartiennent à leurs propriétaires. OnDeviceAI n'est affiliée à aucun d'eux.</p>
+</footer>
+</body>
+</html>
