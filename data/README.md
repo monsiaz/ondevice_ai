@@ -2,7 +2,7 @@
 
 `catalog.json` is the file the app reads its model and device figures from. `quality-questions.json` holds the 30 questions of the quality check. This page says how each field was obtained so that it can be checked or redone. Everything below was read or measured on 2026-12-11.
 
-The catalog published here is the one prepared for the upcoming version 2.1: 21 models. Version 2.0, the version on the App Store today, offers seven of them (Llama 3.2 1B, Qwen3 1.7B, Qwen3.5 2B, SmolLM3 3B, Llama 3.2 3B, Qwen3 4B, Gemma 3n E2B) and shows only their download size and a memory requirement.
+The catalog published here is the one prepared for the upcoming version 2.1: 17 models. `catalog.sources.md` is the working note kept next to the catalog in the app: it also lists the models that were tested and left out. Version 2.0, the version on the App Store today, offers seven of them (Llama 3.2 1B, Qwen3 1.7B, Qwen3.5 2B, SmolLM3 3B, Llama 3.2 3B, Qwen3 4B, Gemma 3n E2B) and shows only their download size and a memory requirement.
 
 Check the files with `python3 scripts/validate-catalog.py` from the root of the repository.
 
