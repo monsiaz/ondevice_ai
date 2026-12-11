@@ -48,18 +48,18 @@ def body(site, lang, page_id, fields, children):
     return "\n".join(piece for piece in pieces if piece)
 
 
-def coming_next(site, lang, heading="h2"):
+def coming_next(site, lang, link=True):
     """The one block that describes the version in preparation. Empty once that version is live."""
     catalog, locale = site.catalog, site.locales[lang]
     following = catalog.next_version
     if not following:
         return ""
     notes = "".join(f"<li>{esc(note)}</li>" for note in following["notes"][lang])
-    return (f'<section class="next" aria-labelledby="next-title"><{heading} id="next-title">'
-            f'{locale.t("next.title", version=following["version"])}</{heading}>'
+    more = f'<p>{site.link(lang, "whats-new", locale.t("next.link"))}</p>' if link else ""
+    return (f'<section class="next" aria-labelledby="next-title"><h2 id="next-title">'
+            f'{locale.t("next.title", version=following["version"])}</h2>'
             f'<p>{locale.t("next.text", version=following["version"], live=catalog.live_version)}</p>'
-            f'<ul>{notes}</ul>'
-            f'<p>{site.link(lang, "whats-new", locale.t("next.link"))}</p></section>')
+            f'<ul>{notes}</ul>{more}</section>')
 
 
 def block(site, lang, name):

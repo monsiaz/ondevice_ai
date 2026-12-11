@@ -76,7 +76,7 @@ def header(site, page):
 <header class="top">
 <a class="brand" href="{site.href(lang, "home")}">{site.config["siteName"]}</a>
 <nav aria-label="{escape(locale.t("nav.label"))}"><ul>{"".join(items)}</ul></nav>
-<details class="lang"><summary aria-label="{escape(locale.t("lang.label"))}">{name}</summary><ul>{languages}</ul></details>
+<details class="lang"><summary aria-label="{escape(locale.t("lang.label"))}: {name}">{name}</summary><ul>{languages}</ul></details>
 </header>"""
 
 
