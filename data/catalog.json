@@ -1,0 +1,1396 @@
+{
+  "benchmark": {
+    "day": "2026-12-11",
+    "machine": "MacBook Pro",
+    "chip": "Apple M5 Max",
+    "runtime": "mlx-swift-lm 3.33.0"
+  },
+  "chips": [
+    {
+      "name": "A20 Pro",
+      "speed": {
+        "millisecondsPerGigabyte": 9.462,
+        "interceptMilliseconds": 1.3,
+        "basis": "measured",
+        "smallestWeightBytes": 335372288,
+        "largestWeightBytes": 3266629225
+      }
+    },
+    {
+      "name": "A19 Pro",
+      "speed": {
+        "millisecondsPerGigabyte": 15.723,
+        "interceptMilliseconds": 0.0,
+        "basis": "measured",
+        "smallestWeightBytes": 335372288,
+        "largestWeightBytes": 2828650240
+      }
+    },
+    {
+      "name": "A19"
+    },
+    {
+      "name": "A18 Pro",
+      "speed": {
+        "millisecondsPerGigabyte": 24.131,
+        "interceptMilliseconds": 0.0,
+        "basis": "extrapolated",
+        "smallestWeightBytes": 335372288,
+        "largestWeightBytes": 2828650240
+      }
+    },
+    {
+      "name": "A18"
+    },
+    {
+      "name": "A17 Pro"
+    },
+    {
+      "name": "A16 Bionic"
+    },
+    {
+      "name": "A16"
+    },
+    {
+      "name": "A15 Bionic"
+    },
+    {
+      "name": "A14 Bionic"
+    },
+    {
+      "name": "A13 Bionic"
+    },
+    {
+      "name": "A12Z Bionic"
+    },
+    {
+      "name": "A12X Bionic"
+    },
+    {
+      "name": "A12 Bionic"
+    },
+    {
+      "name": "M5"
+    },
+    {
+      "name": "M4"
+    },
+    {
+      "name": "M3"
+    },
+    {
+      "name": "M2"
+    },
+    {
+      "name": "M1"
+    }
+  ],
+  "devices": [
+    {
+      "name": "iPhone Duo",
+      "kind": "iphone",
+      "year": 2026,
+      "chip": "A20 Pro",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": []
+    },
+    {
+      "name": "iPhone 18 Pro Max",
+      "kind": "iphone",
+      "year": 2026,
+      "chip": "A20 Pro",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone19,3"
+      ]
+    },
+    {
+      "name": "iPhone 18 Pro",
+      "kind": "iphone",
+      "year": 2026,
+      "chip": "A20 Pro",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone19,2"
+      ]
+    },
+    {
+      "name": "iPhone 17e",
+      "kind": "iphone",
+      "year": 2026,
+      "chip": "A19",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone18,5"
+      ]
+    },
+    {
+      "name": "iPhone Air",
+      "kind": "iphone",
+      "year": 2025,
+      "chip": "A19 Pro",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone18,4"
+      ]
+    },
+    {
+      "name": "iPhone 17 Pro Max",
+      "kind": "iphone",
+      "year": 2025,
+      "chip": "A19 Pro",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone18,2"
+      ]
+    },
+    {
+      "name": "iPhone 17 Pro",
+      "kind": "iphone",
+      "year": 2025,
+      "chip": "A19 Pro",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone18,1"
+      ]
+    },
+    {
+      "name": "iPhone 17",
+      "kind": "iphone",
+      "year": 2025,
+      "chip": "A19",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone18,3"
+      ]
+    },
+    {
+      "name": "iPhone 16e",
+      "kind": "iphone",
+      "year": 2025,
+      "chip": "A18",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone17,5"
+      ]
+    },
+    {
+      "name": "iPhone 16 Pro Max",
+      "kind": "iphone",
+      "year": 2024,
+      "chip": "A18 Pro",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone17,2"
+      ]
+    },
+    {
+      "name": "iPhone 16 Pro",
+      "kind": "iphone",
+      "year": 2024,
+      "chip": "A18 Pro",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone17,1"
+      ]
+    },
+    {
+      "name": "iPhone 16 Plus",
+      "kind": "iphone",
+      "year": 2024,
+      "chip": "A18",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone17,4"
+      ]
+    },
+    {
+      "name": "iPhone 16",
+      "kind": "iphone",
+      "year": 2024,
+      "chip": "A18",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone17,3"
+      ]
+    },
+    {
+      "name": "iPhone 15 Pro Max",
+      "kind": "iphone",
+      "year": 2023,
+      "chip": "A17 Pro",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone16,2"
+      ]
+    },
+    {
+      "name": "iPhone 15 Pro",
+      "kind": "iphone",
+      "year": 2023,
+      "chip": "A17 Pro",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPhone16,1"
+      ]
+    },
+    {
+      "name": "iPhone 15 Plus",
+      "kind": "iphone",
+      "year": 2023,
+      "chip": "A16 Bionic",
+      "memoryGB": 6,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPhone15,5"
+      ]
+    },
+    {
+      "name": "iPhone 15",
+      "kind": "iphone",
+      "year": 2023,
+      "chip": "A16 Bionic",
+      "memoryGB": 6,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPhone15,4"
+      ]
+    },
+    {
+      "name": "iPhone 14 Pro Max",
+      "kind": "iphone",
+      "year": 2022,
+      "chip": "A16 Bionic",
+      "memoryGB": 6,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPhone15,3"
+      ]
+    },
+    {
+      "name": "iPhone 14 Pro",
+      "kind": "iphone",
+      "year": 2022,
+      "chip": "A16 Bionic",
+      "memoryGB": 6,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPhone15,2"
+      ]
+    },
+    {
+      "name": "iPhone 14 Plus",
+      "kind": "iphone",
+      "year": 2022,
+      "chip": "A15 Bionic",
+      "memoryGB": 6,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPhone14,8"
+      ]
+    },
+    {
+      "name": "iPhone 14",
+      "kind": "iphone",
+      "year": 2022,
+      "chip": "A15 Bionic",
+      "memoryGB": 6,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPhone14,7"
+      ]
+    },
+    {
+      "name": "iPad mini (A20 Pro)",
+      "kind": "ipad",
+      "year": 2026,
+      "chip": "A20 Pro",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": []
+    },
+    {
+      "name": "iPad Air (M4)",
+      "kind": "ipad",
+      "year": 2026,
+      "chip": "M4",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad16,8",
+        "iPad16,9",
+        "iPad16,10",
+        "iPad16,11"
+      ]
+    },
+    {
+      "name": "iPad Pro (M5)",
+      "kind": "ipad",
+      "year": 2025,
+      "chip": "M5",
+      "memoryGB": 12,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad17,2",
+        "iPad17,4"
+      ]
+    },
+    {
+      "name": "iPad (A16)",
+      "kind": "ipad",
+      "year": 2025,
+      "chip": "A16",
+      "memoryGB": 6,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad15,7",
+        "iPad15,8"
+      ]
+    },
+    {
+      "name": "iPad Air (M3)",
+      "kind": "ipad",
+      "year": 2025,
+      "chip": "M3",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad15,3",
+        "iPad15,4",
+        "iPad15,5",
+        "iPad15,6"
+      ]
+    },
+    {
+      "name": "iPad mini (A17 Pro)",
+      "kind": "ipad",
+      "year": 2024,
+      "chip": "A17 Pro",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad16,1",
+        "iPad16,2"
+      ]
+    },
+    {
+      "name": "iPad Pro (M4)",
+      "kind": "ipad",
+      "year": 2024,
+      "chip": "M4",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad16,3",
+        "iPad16,4",
+        "iPad16,5",
+        "iPad16,6"
+      ]
+    },
+    {
+      "name": "iPad Air (M2)",
+      "kind": "ipad",
+      "year": 2024,
+      "chip": "M2",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad14,8",
+        "iPad14,9",
+        "iPad14,10",
+        "iPad14,11"
+      ]
+    },
+    {
+      "name": "iPad Pro (M2)",
+      "kind": "ipad",
+      "year": 2022,
+      "chip": "M2",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad14,3",
+        "iPad14,4",
+        "iPad14,5",
+        "iPad14,6"
+      ]
+    },
+    {
+      "name": "iPad (10th generation)",
+      "kind": "ipad",
+      "year": 2022,
+      "chip": "A14 Bionic",
+      "memoryGB": 4,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad13,18",
+        "iPad13,19"
+      ]
+    },
+    {
+      "name": "iPad Air (5th generation)",
+      "kind": "ipad",
+      "year": 2022,
+      "chip": "M1",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad13,16",
+        "iPad13,17"
+      ]
+    },
+    {
+      "name": "iPad mini (6th generation)",
+      "kind": "ipad",
+      "year": 2021,
+      "chip": "A15 Bionic",
+      "memoryGB": 4,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad14,1",
+        "iPad14,2"
+      ]
+    },
+    {
+      "name": "iPad (9th generation)",
+      "kind": "ipad",
+      "year": 2021,
+      "chip": "A13 Bionic",
+      "memoryGB": 3,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad12,1",
+        "iPad12,2"
+      ]
+    },
+    {
+      "name": "iPad Pro (M1)",
+      "kind": "ipad",
+      "year": 2021,
+      "chip": "M1",
+      "memoryGB": 8,
+      "appleIntelligence": true,
+      "identifiers": [
+        "iPad13,4",
+        "iPad13,5",
+        "iPad13,6",
+        "iPad13,7",
+        "iPad13,8",
+        "iPad13,9",
+        "iPad13,10",
+        "iPad13,11"
+      ]
+    },
+    {
+      "name": "iPad Air (4th generation)",
+      "kind": "ipad",
+      "year": 2020,
+      "chip": "A14 Bionic",
+      "memoryGB": 4,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad13,1",
+        "iPad13,2"
+      ]
+    },
+    {
+      "name": "iPad (8th generation)",
+      "kind": "ipad",
+      "year": 2020,
+      "chip": "A12 Bionic",
+      "memoryGB": 3,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad11,6",
+        "iPad11,7"
+      ]
+    },
+    {
+      "name": "iPad Pro (2020)",
+      "kind": "ipad",
+      "year": 2020,
+      "chip": "A12Z Bionic",
+      "memoryGB": 6,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad8,9",
+        "iPad8,10",
+        "iPad8,11",
+        "iPad8,12"
+      ]
+    },
+    {
+      "name": "iPad Air (3rd generation)",
+      "kind": "ipad",
+      "year": 2019,
+      "chip": "A12 Bionic",
+      "memoryGB": 3,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad11,3",
+        "iPad11,4"
+      ]
+    },
+    {
+      "name": "iPad mini (5th generation)",
+      "kind": "ipad",
+      "year": 2019,
+      "chip": "A12 Bionic",
+      "memoryGB": 3,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad11,1",
+        "iPad11,2"
+      ]
+    },
+    {
+      "name": "iPad Pro (2018)",
+      "kind": "ipad",
+      "year": 2018,
+      "chip": "A12X Bionic",
+      "memoryGB": 4,
+      "appleIntelligence": false,
+      "identifiers": [
+        "iPad8,1",
+        "iPad8,2",
+        "iPad8,3",
+        "iPad8,4",
+        "iPad8,5",
+        "iPad8,6",
+        "iPad8,7",
+        "iPad8,8"
+      ]
+    }
+  ],
+  "models": [
+    {
+      "id": "mlx-community/LFM2-350M-4bit",
+      "name": "LFM2 350M",
+      "publisher": "Liquid AI",
+      "family": "LFM",
+      "parameterCount": "350M",
+      "quantization": "4-bit",
+      "downloadBytes": 204377201,
+      "minimumMemoryBytes": 1610612736,
+      "contextTokens": 128000,
+      "license": {
+        "name": "LFM Open License v1.0",
+        "url": "https://www.liquid.ai/lfm-license",
+        "terms": "conditional"
+      },
+      "languages": [
+        "en",
+        "ar",
+        "zh",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "es"
+      ],
+      "strengths": [
+        "general",
+        "fast"
+      ],
+      "summaryKey": "catalog.lfm2_350m.summary",
+      "benchmark": {
+        "qualityPassed": 19,
+        "qualityTotal": 30,
+        "tokensPerSecond": 554.6,
+        "peakMemoryBytes": 891028560
+      },
+      "languageWeightBytes": 199491072,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/LFM2-700M-4bit",
+      "name": "LFM2 700M",
+      "publisher": "Liquid AI",
+      "family": "LFM",
+      "parameterCount": "700M",
+      "quantization": "4-bit",
+      "downloadBytes": 422676864,
+      "minimumMemoryBytes": 2684354560,
+      "contextTokens": 128000,
+      "license": {
+        "name": "LFM Open License v1.0",
+        "url": "https://www.liquid.ai/lfm-license",
+        "terms": "conditional"
+      },
+      "languages": [
+        "en",
+        "ar",
+        "zh",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "es"
+      ],
+      "strengths": [
+        "general",
+        "fast"
+      ],
+      "summaryKey": "catalog.lfm2_700m.summary",
+      "benchmark": {
+        "qualityPassed": 22,
+        "qualityTotal": 30,
+        "tokensPerSecond": 565.0,
+        "peakMemoryBytes": 1315947744
+      },
+      "languageWeightBytes": 417790464,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/Qwen3.5-0.8B-4bit",
+      "name": "Qwen3.5 0.8B",
+      "publisher": "Alibaba",
+      "family": "Qwen",
+      "parameterCount": "0.8B",
+      "quantization": "4-bit",
+      "downloadBytes": 652027143,
+      "minimumMemoryBytes": 2684354560,
+      "contextTokens": 262144,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "general",
+        "fast"
+      ],
+      "summaryKey": "catalog.qwen3_5_0_8b.summary",
+      "benchmark": {
+        "qualityPassed": 19,
+        "qualityTotal": 30,
+        "tokensPerSecond": 236.4,
+        "peakMemoryBytes": 1503200480
+      },
+      "languageWeightBytes": 423938240,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/LFM2.5-1.2B-Instruct-4bit",
+      "name": "LFM2.5 1.2B",
+      "publisher": "Liquid AI",
+      "family": "LFM",
+      "parameterCount": "1.2B",
+      "quantization": "4-bit",
+      "downloadBytes": 663393252,
+      "minimumMemoryBytes": 2684354560,
+      "contextTokens": 128000,
+      "license": {
+        "name": "LFM Open License v1.0",
+        "url": "https://www.liquid.ai/lfm-license",
+        "terms": "conditional"
+      },
+      "languages": [
+        "en",
+        "ar",
+        "zh",
+        "fr",
+        "de",
+        "ja",
+        "ko",
+        "es"
+      ],
+      "strengths": [
+        "general",
+        "multilingual",
+        "fast"
+      ],
+      "summaryKey": "catalog.lfm2_5_1_2b.summary",
+      "benchmark": {
+        "qualityPassed": 27,
+        "qualityTotal": 30,
+        "tokensPerSecond": 501.5,
+        "peakMemoryBytes": 1488569832
+      },
+      "languageWeightBytes": 658503168,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/Llama-3.2-1B-Instruct-4bit",
+      "name": "Llama 3.2 1B",
+      "publisher": "Meta",
+      "family": "Llama",
+      "parameterCount": "1B",
+      "quantization": "4-bit",
+      "downloadBytes": 712575975,
+      "minimumMemoryBytes": 3221225472,
+      "contextTokens": 131072,
+      "license": {
+        "name": "Llama 3.2 Community License",
+        "url": "https://dev.meta.ai/llama/llama3_2/license",
+        "terms": "conditional"
+      },
+      "languages": [
+        "en",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "hi",
+        "es",
+        "th"
+      ],
+      "strengths": [
+        "general",
+        "fast"
+      ],
+      "summaryKey": "catalog.llama_3_2_1b.summary",
+      "benchmark": {
+        "qualityPassed": 23,
+        "qualityTotal": 30,
+        "tokensPerSecond": 429.7,
+        "peakMemoryBytes": 1558054424
+      },
+      "languageWeightBytes": 695242752,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/granite-4.0-1b-4bit",
+      "name": "Granite 4.0 1B",
+      "publisher": "IBM",
+      "family": "Granite",
+      "parameterCount": "1B",
+      "quantization": "4-bit",
+      "downloadBytes": 927059922,
+      "minimumMemoryBytes": 3221225472,
+      "contextTokens": 131072,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "general",
+        "fast"
+      ],
+      "summaryKey": "catalog.granite_4_0_1b.summary",
+      "benchmark": {
+        "qualityPassed": 27,
+        "qualityTotal": 30,
+        "tokensPerSecond": 145.5,
+        "peakMemoryBytes": 1761576664
+      },
+      "languageWeightBytes": 918097920,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/Qwen2.5-Coder-1.5B-Instruct-4bit",
+      "name": "Qwen2.5 Coder 1.5B",
+      "publisher": "Alibaba",
+      "family": "Qwen",
+      "parameterCount": "1.5B",
+      "quantization": "4-bit",
+      "downloadBytes": 878497865,
+      "minimumMemoryBytes": 4294967296,
+      "contextTokens": 32768,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "code",
+        "fast"
+      ],
+      "summaryKey": "catalog.qwen2_5_coder_1_5b.summary",
+      "benchmark": {
+        "qualityPassed": 23,
+        "qualityTotal": 30,
+        "tokensPerSecond": 231.3,
+        "peakMemoryBytes": 2032748200
+      },
+      "languageWeightBytes": 868547584,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/Qwen3-1.7B-4bit",
+      "name": "Qwen3 1.7B",
+      "publisher": "Alibaba",
+      "family": "Qwen",
+      "parameterCount": "1.7B",
+      "quantization": "4-bit",
+      "downloadBytes": 982341391,
+      "minimumMemoryBytes": 4294967296,
+      "contextTokens": 40960,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "general"
+      ],
+      "summaryKey": "catalog.qwen3_1_7b.summary",
+      "benchmark": {
+        "qualityPassed": 23,
+        "qualityTotal": 30,
+        "tokensPerSecond": 247.7,
+        "peakMemoryBytes": 1949009720
+      },
+      "languageWeightBytes": 968001536,
+      "publishedSpeeds": [
+        {
+          "device": "iPhone 18 Pro",
+          "tokensPerSecond": 101.3,
+          "source": "edge-llm-bench",
+          "url": "https://github.com/john-rocky/edge-llm-bench/blob/main/results/summary/device-runs.csv"
+        },
+        {
+          "device": "iPhone 17 Pro",
+          "tokensPerSecond": 66.0,
+          "source": "edge-llm-bench",
+          "url": "https://github.com/john-rocky/edge-llm-bench/blob/main/results/summary/device-runs.csv"
+        }
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-2B-4bit",
+      "name": "Qwen3.5 2B",
+      "publisher": "Alibaba",
+      "family": "Qwen",
+      "parameterCount": "2B",
+      "quantization": "4-bit",
+      "downloadBytes": 1749079691,
+      "minimumMemoryBytes": 4294967296,
+      "contextTokens": 262144,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "general"
+      ],
+      "summaryKey": "catalog.qwen3_5_2b.summary",
+      "benchmark": {
+        "qualityPassed": 25,
+        "qualityTotal": 30,
+        "tokensPerSecond": 218.6,
+        "peakMemoryBytes": 2177959592
+      },
+      "languageWeightBytes": 1059315904,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "LiquidAI/LFM2.5-2.6B-MLX-4bit",
+      "name": "LFM2.5 2.6B",
+      "publisher": "Liquid AI",
+      "family": "LFM",
+      "parameterCount": "2.6B",
+      "quantization": "4-bit",
+      "downloadBytes": 1601108840,
+      "minimumMemoryBytes": 4831838208,
+      "contextTokens": 131072,
+      "license": {
+        "name": "LFM Open License v1.0",
+        "url": "https://www.liquid.ai/lfm-license",
+        "terms": "conditional"
+      },
+      "languages": [
+        "ar",
+        "zh",
+        "en",
+        "fr",
+        "de",
+        "hi",
+        "id",
+        "it",
+        "ja",
+        "ko",
+        "pl",
+        "pt",
+        "ru",
+        "es",
+        "th",
+        "vi"
+      ],
+      "strengths": [
+        "general",
+        "reasoning",
+        "multilingual"
+      ],
+      "summaryKey": "catalog.lfm2_5_2_6b.summary",
+      "benchmark": {
+        "qualityPassed": 29,
+        "qualityTotal": 30,
+        "tokensPerSecond": 237.9,
+        "peakMemoryBytes": 2554759496
+      },
+      "languageWeightBytes": 1583085568,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/SmolLM3-3B-4bit",
+      "name": "SmolLM3 3B",
+      "publisher": "Hugging Face",
+      "family": "SmolLM",
+      "parameterCount": "3B",
+      "quantization": "4-bit",
+      "downloadBytes": 1747378363,
+      "minimumMemoryBytes": 5368709120,
+      "contextTokens": 65536,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [
+        "en",
+        "fr",
+        "es",
+        "it",
+        "pt",
+        "zh",
+        "ar",
+        "ru"
+      ],
+      "strengths": [
+        "general",
+        "reasoning",
+        "multilingual"
+      ],
+      "summaryKey": "catalog.smollm3_3b.summary",
+      "benchmark": {
+        "qualityPassed": 28,
+        "qualityTotal": 30,
+        "tokensPerSecond": 190.8,
+        "peakMemoryBytes": 2768505424
+      },
+      "languageWeightBytes": 1729957888,
+      "publishedSpeeds": [
+        {
+          "device": "iPhone 17 Pro",
+          "tokensPerSecond": 34.3,
+          "source": "apple-silicon-llm-bench",
+          "url": "https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md"
+        }
+      ]
+    },
+    {
+      "id": "mlx-community/Llama-3.2-3B-Instruct-4bit",
+      "name": "Llama 3.2 3B",
+      "publisher": "Meta",
+      "family": "Llama",
+      "parameterCount": "3B",
+      "quantization": "4-bit",
+      "downloadBytes": 1824807894,
+      "minimumMemoryBytes": 5368709120,
+      "contextTokens": 131072,
+      "license": {
+        "name": "Llama 3.2 Community License",
+        "url": "https://dev.meta.ai/llama/llama3_2/license",
+        "terms": "conditional"
+      },
+      "languages": [
+        "en",
+        "de",
+        "fr",
+        "it",
+        "pt",
+        "hi",
+        "es",
+        "th"
+      ],
+      "strengths": [
+        "general",
+        "reasoning",
+        "multilingual"
+      ],
+      "summaryKey": "catalog.llama_3_2_3b.summary",
+      "benchmark": {
+        "qualityPassed": 29,
+        "qualityTotal": 30,
+        "tokensPerSecond": 224.4,
+        "peakMemoryBytes": 2780301616
+      },
+      "languageWeightBytes": 1807423488,
+      "publishedSpeeds": [
+        {
+          "device": "iPhone 17 Pro",
+          "tokensPerSecond": 33.8,
+          "source": "apple-silicon-llm-bench",
+          "url": "https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md"
+        }
+      ]
+    },
+    {
+      "id": "mlx-community/granite-4.1-3b-4bit",
+      "name": "Granite 4.1 3B",
+      "publisher": "IBM",
+      "family": "Granite",
+      "parameterCount": "3B",
+      "quantization": "4-bit",
+      "downloadBytes": 2134388914,
+      "minimumMemoryBytes": 5368709120,
+      "contextTokens": 131072,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "general",
+        "reasoning"
+      ],
+      "summaryKey": "catalog.granite_4_1_3b.summary",
+      "benchmark": {
+        "qualityPassed": 29,
+        "qualityTotal": 30,
+        "tokensPerSecond": 154.5,
+        "peakMemoryBytes": 3050572440
+      },
+      "languageWeightBytes": 2127057920,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/Phi-4-mini-instruct-4bit",
+      "name": "Phi-4 mini",
+      "publisher": "Microsoft",
+      "family": "Phi",
+      "parameterCount": "3.8B",
+      "quantization": "4-bit",
+      "downloadBytes": 2177574851,
+      "minimumMemoryBytes": 6442450944,
+      "contextTokens": 131072,
+      "license": {
+        "name": "MIT",
+        "url": "https://opensource.org/license/mit",
+        "terms": "permissive"
+      },
+      "languages": [
+        "ar",
+        "zh",
+        "cs",
+        "da",
+        "nl",
+        "en",
+        "fi",
+        "fr",
+        "de",
+        "he",
+        "hu",
+        "it",
+        "ja",
+        "ko",
+        "no",
+        "pl",
+        "pt",
+        "ru",
+        "es",
+        "sv",
+        "th",
+        "tr",
+        "uk"
+      ],
+      "strengths": [
+        "general",
+        "multilingual"
+      ],
+      "summaryKey": "catalog.phi_4_mini.summary",
+      "benchmark": {
+        "qualityPassed": 26,
+        "qualityTotal": 30,
+        "tokensPerSecond": 174.1,
+        "peakMemoryBytes": 3407481544
+      },
+      "languageWeightBytes": 2158049280,
+      "publishedSpeeds": [
+        {
+          "device": "iPhone 17 Pro",
+          "tokensPerSecond": 29.3,
+          "source": "apple-silicon-llm-bench",
+          "url": "https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md"
+        }
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3-4B-4bit",
+      "name": "Qwen3 4B",
+      "publisher": "Alibaba",
+      "family": "Qwen",
+      "parameterCount": "4B",
+      "quantization": "4-bit",
+      "downloadBytes": 2277297903,
+      "minimumMemoryBytes": 6442450944,
+      "contextTokens": 40960,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "general",
+        "reasoning"
+      ],
+      "summaryKey": "catalog.qwen3_4b.summary",
+      "benchmark": {
+        "qualityPassed": 27,
+        "qualityTotal": 30,
+        "tokensPerSecond": 174.0,
+        "peakMemoryBytes": 3328346920
+      },
+      "languageWeightBytes": 2262920192,
+      "publishedSpeeds": [
+        {
+          "device": "iPhone 18 Pro",
+          "tokensPerSecond": 45.3,
+          "source": "edge-llm-bench",
+          "url": "https://github.com/john-rocky/edge-llm-bench/blob/main/results/summary/device-runs.csv"
+        },
+        {
+          "device": "iPhone 17 Pro",
+          "tokensPerSecond": 28.2,
+          "source": "edge-llm-bench",
+          "url": "https://github.com/john-rocky/edge-llm-bench/blob/main/results/summary/device-runs.csv"
+        }
+      ]
+    },
+    {
+      "id": "mlx-community/Ministral-3-3B-Instruct-2512-4bit",
+      "name": "Ministral 3 3B",
+      "publisher": "Mistral AI",
+      "family": "Mistral",
+      "parameterCount": "3B",
+      "quantization": "4-bit",
+      "downloadBytes": 2779150244,
+      "minimumMemoryBytes": 6442450944,
+      "contextTokens": 262144,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [
+        "en",
+        "fr",
+        "es",
+        "de",
+        "it",
+        "pt",
+        "nl",
+        "zh",
+        "ja",
+        "ko",
+        "ar"
+      ],
+      "strengths": [
+        "general",
+        "multilingual"
+      ],
+      "summaryKey": "catalog.ministral_3_3b.summary",
+      "benchmark": {
+        "qualityPassed": 27,
+        "qualityTotal": 30,
+        "tokensPerSecond": 200.9,
+        "peakMemoryBytes": 3152988968
+      },
+      "languageWeightBytes": 1929050112,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/gemma-3-4b-it-qat-4bit",
+      "name": "Gemma 3 4B",
+      "publisher": "Google",
+      "family": "Gemma",
+      "parameterCount": "4B",
+      "quantization": "4-bit",
+      "downloadBytes": 3029994301,
+      "minimumMemoryBytes": 6442450944,
+      "contextTokens": 131072,
+      "license": {
+        "name": "Gemma Terms of Use",
+        "url": "https://gemma.ai/resources/terms/",
+        "terms": "conditional"
+      },
+      "languages": [],
+      "strengths": [
+        "general",
+        "reasoning"
+      ],
+      "summaryKey": "catalog.gemma_3_4b.summary",
+      "benchmark": {
+        "qualityPassed": 29,
+        "qualityTotal": 30,
+        "tokensPerSecond": 135.0,
+        "peakMemoryBytes": 3618704456
+      },
+      "languageWeightBytes": 2560756736,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/gemma-4-e2b-it-4bit",
+      "name": "Gemma 4 E2B",
+      "publisher": "Google",
+      "family": "Gemma",
+      "parameterCount": "E2B",
+      "quantization": "4-bit",
+      "downloadBytes": 3583086498,
+      "minimumMemoryBytes": 6442450944,
+      "contextTokens": 131072,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "general"
+      ],
+      "summaryKey": "catalog.gemma_4_e2b.summary",
+      "benchmark": {
+        "qualityPassed": 27,
+        "qualityTotal": 30,
+        "tokensPerSecond": 141.6,
+        "peakMemoryBytes": 3361885232
+      },
+      "languageWeightBytes": 1282775622,
+      "publishedSpeeds": [
+        {
+          "device": "iPhone 18 Pro",
+          "tokensPerSecond": 71.4,
+          "source": "edge-llm-bench",
+          "url": "https://github.com/john-rocky/edge-llm-bench/blob/main/results/summary/device-runs.csv"
+        },
+        {
+          "device": "iPhone 17 Pro",
+          "tokensPerSecond": 47.8,
+          "source": "apple-silicon-llm-bench",
+          "url": "https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md"
+        }
+      ]
+    },
+    {
+      "id": "mlx-community/Qwen3.5-4B-4bit",
+      "name": "Qwen3.5 4B",
+      "publisher": "Alibaba",
+      "family": "Qwen",
+      "parameterCount": "4B",
+      "quantization": "4-bit",
+      "downloadBytes": 3061129077,
+      "minimumMemoryBytes": 6979321856,
+      "contextTokens": 262144,
+      "license": {
+        "name": "Apache 2.0",
+        "url": "https://www.apache.org/licenses/LICENSE-2.0",
+        "terms": "permissive"
+      },
+      "languages": [],
+      "strengths": [
+        "general"
+      ],
+      "summaryKey": "catalog.qwen3_5_4b.summary",
+      "benchmark": {
+        "qualityPassed": 28,
+        "qualityTotal": 30,
+        "tokensPerSecond": 152.2,
+        "peakMemoryBytes": 3849013840
+      },
+      "languageWeightBytes": 2367118848,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/gemma-3n-E2B-it-lm-4bit",
+      "name": "Gemma 3n E2B",
+      "publisher": "Google",
+      "family": "Gemma",
+      "parameterCount": "E2B",
+      "quantization": "4-bit",
+      "downloadBytes": 2542399762,
+      "minimumMemoryBytes": 8589934592,
+      "contextTokens": 32768,
+      "license": {
+        "name": "Gemma Terms of Use",
+        "url": "https://gemma.ai/resources/terms/",
+        "terms": "conditional"
+      },
+      "languages": [],
+      "strengths": [
+        "general"
+      ],
+      "summaryKey": "catalog.gemma_3n_e2b.summary",
+      "benchmark": {
+        "qualityPassed": 28,
+        "qualityTotal": 30,
+        "tokensPerSecond": 60.6,
+        "peakMemoryBytes": 4638608288
+      },
+      "languageWeightBytes": 1374861504,
+      "publishedSpeeds": []
+    },
+    {
+      "id": "mlx-community/gemma-3n-E4B-it-lm-4bit",
+      "name": "Gemma 3n E4B",
+      "publisher": "Google",
+      "family": "Gemma",
+      "parameterCount": "E4B",
+      "quantization": "4-bit",
+      "downloadBytes": 3898521042,
+      "minimumMemoryBytes": 10200547328,
+      "contextTokens": 32768,
+      "license": {
+        "name": "Gemma Terms of Use",
+        "url": "https://gemma.ai/resources/terms/",
+        "terms": "conditional"
+      },
+      "languages": [],
+      "strengths": [
+        "general",
+        "reasoning"
+      ],
+      "summaryKey": "catalog.gemma_3n_e4b.summary",
+      "benchmark": {
+        "qualityPassed": 30,
+        "qualityTotal": 30,
+        "tokensPerSecond": 51.9,
+        "peakMemoryBytes": 5754310424
+      },
+      "languageWeightBytes": 2542168544,
+      "publishedSpeeds": []
+    }
+  ],
+  "speedSources": [
+    {
+      "name": "edge-llm-bench",
+      "url": "https://github.com/john-rocky/edge-llm-bench/blob/main/results/summary/device-runs.csv"
+    },
+    {
+      "name": "apple-silicon-llm-bench",
+      "url": "https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md"
+    },
+    {
+      "name": "Jon Ready, Continuous batching on an iPhone",
+      "url": "https://jonready.com/blog/posts/continuous-batching-on-an-iphone.html"
+    },
+    {
+      "name": "Geekbench 6 Metal",
+      "url": "https://browser.geekbench.com/metal-benchmarks"
+    }
+  ]
+}
