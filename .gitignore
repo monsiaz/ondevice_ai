@@ -1,5 +1,5 @@
 # Source code (private, not in public repo)
-Sources/
+/Sources/
 OnDeviceAI/
 *.xcodeproj/
 *.xcworkspace/
