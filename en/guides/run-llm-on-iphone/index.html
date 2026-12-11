@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to run an LLM on your iPhone | OnDeviceAI</title>
+<meta name="description" content="What you need to run a language model on an iPhone, and the steps in OnDeviceAI: pick a model that fits your memory, download it once, chat offline.">
+<link rel="canonical" href="https://monsiaz.github.io/ondevice_ai/en/guides/run-llm-on-iphone/">
+<link rel="alternate" hreflang="en" href="https://monsiaz.github.io/ondevice_ai/en/guides/run-llm-on-iphone/">
+<link rel="alternate" hreflang="fr" href="https://monsiaz.github.io/ondevice_ai/fr/guides/llm-sur-iphone/">
+<link rel="alternate" hreflang="x-default" href="https://monsiaz.github.io/ondevice_ai/en/guides/run-llm-on-iphone/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OnDeviceAI">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/en/guides/run-llm-on-iphone/">
+<meta property="og:title" content="How to run an LLM on your iPhone | OnDeviceAI">
+<meta property="og:description" content="What you need to run a language model on an iPhone, and the steps in OnDeviceAI: pick a model that fits your memory, download it once, chat offline.">
+<meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/assets/og-guides-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A figure drawn with one line, standing on a ground line, next to the name OnDeviceAI.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDF3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1226" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/ondevice_ai/assets/favicon.png">
+<link rel="apple-touch-icon" href="/ondevice_ai/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/ondevice_ai/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OnDeviceAI", "item": "https://monsiaz.github.io/ondevice_ai/en/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://monsiaz.github.io/ondevice_ai/en/guides/"}, {"@type": "ListItem", "position": 3, "name": "Run a language model on your iPhone, step by step", "item": "https://monsiaz.github.io/ondevice_ai/en/guides/run-llm-on-iphone/"}]}, {"@type": "Article", "headline": "Run a language model on your iPhone, step by step", "description": "What you need to run a language model on an iPhone, and the steps in OnDeviceAI: pick a model that fits your memory, download it once, chat offline.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "en", "author": {"@type": "Person", "name": "Simon Azoulay"}, "mainEntityOfPage": "https://monsiaz.github.io/ondevice_ai/en/guides/run-llm-on-iphone/", "image": "https://monsiaz.github.io/ondevice_ai/assets/og-guides-en.png"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Can every iPhone run a language model?", "acceptedAnswer": {"@type": "Answer", "text": "Every iPhone that runs iOS 26 can run at least the lightest models in the app. What changes with the device is how large a model fits in its memory. The iPhone pages list what fits on each one."}}, {"@type": "Question", "name": "Does it use mobile data?", "acceptedAnswer": {"@type": "Answer", "text": "Only while a model downloads, and only if you start the download without Wi-Fi. Chatting uses no data at all."}}, {"@type": "Question", "name": "Is the answer sent anywhere?", "acceptedAnswer": {"@type": "Answer", "text": "No. The app has no server. The only network request it makes is the model download from Hugging Face. The privacy policy describes that request."}}]}]}</script>
+</head>
+<body class="guide">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+<a class="brand" href="/ondevice_ai/en/">OnDeviceAI</a>
+<nav aria-label="Sections"><ul><li><a href="/ondevice_ai/en/features/">Features</a></li><li><a href="/ondevice_ai/en/models/">Models</a></li><li><a href="/ondevice_ai/en/devices/iphone/">Devices</a></li><li><a href="/ondevice_ai/en/guides/" aria-current="true">Guides</a></li></ul></nav>
+<details class="lang"><summary aria-label="Language">English</summary><ul><li><a href="/ondevice_ai/en/guides/run-llm-on-iphone/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/ondevice_ai/fr/guides/llm-sur-iphone/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+</header>
+<main id="main">
+<nav class="crumbs" aria-label="You are here"><ol><li><a href="/ondevice_ai/en/">OnDeviceAI</a></li><li><a href="/ondevice_ai/en/guides/">Guides</a></li><li aria-current="page">Run a language model on your iPhone, step by step</li></ol></nav>
+<div class="title"><h1>Run a language model on your iPhone, step by step</h1><img class="mark" src="/ondevice_ai/assets/mark.svg" width="84" height="70" alt=""></div>
+
+<div class="body">
+<p>A language model is a large file of numbers and a program that reads it. Both can live on a phone. Once the file is on your iPhone, the questions you type and the answers you get never leave it.</p>
+<p>This guide uses OnDeviceAI, version 2.0. The app is free and has no account.</p>
+<h2 id="what-you-need">What you need</h2>
+<ul><li>An iPhone or iPad running iOS 26 or iPadOS 26.</li><li>Free storage for the model. The lightest model the app offers today is a 713 MB download, the largest 2.54 GB.</li><li>Enough memory. This is the real limit: a model has to fit in memory while it runs, next to the system. <a href="/ondevice_ai/en/guides/iphone-ram/">How much memory each iPhone has</a> is listed in a separate guide.</li><li>A connection for the download only. Wi-Fi is the sensible choice for files of this size.</li></ul>
+<h2 id="the-short-way-apple-intelligence">The short way: Apple Intelligence</h2>
+<p>If your device supports Apple Intelligence and it is turned on in the Settings app, there is nothing to download. Open OnDeviceAI and write. The app uses the model Apple built into the system. See the <a href="/ondevice_ai/en/guides/apple-intelligence-supported-devices/">list of supported devices</a>.</p>
+<h2 id="the-steps-with-an-open-model">The steps with an open model</h2>
+<ol><li>Open OnDeviceAI and tap the model menu at the top of the chat screen.</li><li>Choose <strong>Manage models</strong>. The app lists 7 open models: Llama 3.2 1B, Qwen3 1.7B, SmolLM3 3B, Qwen3.5 2B, Llama 3.2 3B, Qwen3 4B and Gemma 3n E2B.</li><li>Read the download size next to each model. The app tells you when a model needs more memory than your device has, and points out the one it recommends for your device.</li><li>Tap <strong>Download</strong>. The files come from the model's page on Hugging Face.</li><li>When the download ends, tap <strong>Use</strong>.</li><li>Go back to the chat and send a message. The reply appears as the model writes it, and you can stop it part way.</li></ol>
+<p>From here on the model runs with MLX, Apple's machine learning framework for Apple silicon, and chatting needs no connection. You can check it: turn on Airplane Mode and ask again.</p>
+<h2 id="which-model-to-start-with">Which model to start with</h2>
+<p>Start small. <a href="/ondevice_ai/en/models/llama-3-2-1b/">Llama 3.2 1B</a> is a 713 MB download and asks for 3 GB of memory, so it fits on every iPhone the app supports. If your device has room, a larger model such as <a href="/ondevice_ai/en/models/smollm3-3b/">SmolLM3 3B</a> or <a href="/ondevice_ai/en/models/llama-3-2-3b/">Llama 3.2 3B</a> answers better and more slowly. The guide to <a href="/ondevice_ai/en/guides/best-llm-for-iphone/">choosing a model</a> goes through the criteria.</p>
+<div class="table wide" role="region" tabindex="0" aria-label="Models in the app today"><table><thead><tr><th scope="col">Model</th><th scope="col">Publisher</th><th scope="col">Download</th><th scope="col">Memory needed</th><th scope="col">Quality check</th><th scope="col">In the app</th></tr></thead><tbody><tr><th scope="row"><a href="/ondevice_ai/en/models/llama-3-2-1b/">Llama 3.2 1B</a></th><td>Meta</td><td>713 MB</td><td>3 GB</td><td>23 of 30</td><td>Today</td></tr><tr><th scope="row"><a href="/ondevice_ai/en/models/qwen3-1-7b/">Qwen3 1.7B</a></th><td>Alibaba</td><td>982 MB</td><td>4 GB</td><td>23 of 30</td><td>Today</td></tr><tr><th scope="row"><a href="/ondevice_ai/en/models/smollm3-3b/">SmolLM3 3B</a></th><td>Hugging Face</td><td>1.75 GB</td><td>5 GB</td><td>28 of 30</td><td>Today</td></tr><tr><th scope="row"><a href="/ondevice_ai/en/models/qwen3-5-2b/">Qwen3.5 2B</a></th><td>Alibaba</td><td>1.75 GB</td><td>4 GB</td><td>25 of 30</td><td>Today</td></tr><tr><th scope="row"><a href="/ondevice_ai/en/models/llama-3-2-3b/">Llama 3.2 3B</a></th><td>Meta</td><td>1.82 GB</td><td>5 GB</td><td>29 of 30</td><td>Today</td></tr><tr><th scope="row"><a href="/ondevice_ai/en/models/qwen3-4b/">Qwen3 4B</a></th><td>Alibaba</td><td>2.28 GB</td><td>6 GB</td><td>27 of 30</td><td>Today</td></tr><tr><th scope="row"><a href="/ondevice_ai/en/models/gemma-3n-e2b/">Gemma 3n E2B</a></th><td>Google</td><td>2.54 GB</td><td>8 GB</td><td>28 of 30</td><td>Today</td></tr></tbody></table></div>
+<h2 id="what-to-expect">What to expect</h2>
+<p>A model that fits in a phone is much smaller than the ones behind online assistants. It writes, summarises, rephrases and explains well enough for daily use. It also makes mistakes with confidence. Check anything that matters.</p>
+<p>A conversation cannot grow forever. Each model reads a limited amount of text at once, its context window. When the app says the conversation is too long, start a new chat. The earlier one stays in History.</p>
+<h2 id="changing-or-removing-a-model">Changing or removing a model</h2>
+<p>You can download several models and switch between them from the model menu. To free storage, delete a model from the same screen. You can download it again later.</p>
+<h3 class="question" id="can-every-iphone-run-a-language-model">Can every iPhone run a language model?</h3>
+<p>Every iPhone that runs iOS 26 can run at least the lightest models in the app. What changes with the device is how large a model fits in its memory. The <a href="/ondevice_ai/en/devices/iphone/">iPhone pages</a> list what fits on each one.</p>
+<h3 class="question" id="does-it-use-mobile-data">Does it use mobile data?</h3>
+<p>Only while a model downloads, and only if you start the download without Wi-Fi. Chatting uses no data at all.</p>
+<h3 class="question" id="is-the-answer-sent-anywhere">Is the answer sent anywhere?</h3>
+<p>No. The app has no server. The only network request it makes is the model download from Hugging Face. The <a href="/ondevice_ai/en/privacy/">privacy policy</a> describes that request.</p>
+<aside class="related"><h2>Read next</h2><ul class="links"><li><a href="/ondevice_ai/en/guides/best-llm-for-iphone/">Which model should you download?</a></li><li><a href="/ondevice_ai/en/guides/iphone-ram/">iPhone memory, model by model, and what it lets you run</a></li><li><a href="/ondevice_ai/en/features/model-library/">Pick a model that fits your device</a></li><li><a href="/ondevice_ai/en/devices/iphone/">iPhone</a></li></ul></aside>
+<p class="updated">Updated on 11 December 2026</p>
+</div>
+</main>
+<footer class="bottom">
+<nav aria-label="More pages"><ul><li><a href="/ondevice_ai/en/compare/">Comparisons</a></li><li><a href="/ondevice_ai/en/glossary/">Glossary</a></li><li><a href="/ondevice_ai/en/whats-new/">What's new</a></li><li><a href="/ondevice_ai/en/support/">Support</a></li><li><a href="/ondevice_ai/en/privacy/">Privacy</a></li><li><a href="/ondevice_ai/en/terms/">Terms</a></li></ul></nav>
+<ul class="langs"><li><a href="/ondevice_ai/en/guides/run-llm-on-iphone/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/ondevice_ai/fr/guides/llm-sur-iphone/" hreflang="fr" lang="fr">Français</a></li></ul>
+<ul class="meta"><li><a href="/ondevice_ai/sitemap.xml">Sitemap</a></li><li><a href="https://github.com/monsiaz/ondevice_ai" rel="noopener">Source and data on GitHub</a></li><li><a href="https://apps.apple.com/app/ondeviceai/id6753147230" rel="noopener">App Store</a></li></ul>
+<p>© 2026 Simon Azoulay. These pages set no cookie and load no analytics script.</p>
+<p>iPhone, iPad and Apple Intelligence are trademarks of Apple Inc. Model and app names belong to their owners. OnDeviceAI is not affiliated with them.</p>
+</footer>
+</body>
+</html>

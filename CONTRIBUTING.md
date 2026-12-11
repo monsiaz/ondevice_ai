@@ -20,9 +20,10 @@ Thank you for taking the time. This repository holds the website of OnDeviceAI, 
 ```sh
 python3 scripts/validate-catalog.py
 swift test --package-path Packages/OnDeviceAICore
+python3 site/build.py && python3 -m unittest discover -s site/tests
 ```
 
-Keep a pull request to one intention, say what changed and why, and list the checks you ran with their result.
+The website is built from `site/`: edit the content or the generator, never the built pages. Keep a pull request to one intention, say what changed and why, and list the checks you ran with their result.
 
 ## Contact
 

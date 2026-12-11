@@ -1,0 +1,38 @@
+# OnDeviceAI
+
+> OnDeviceAI is a chat assistant whose language models run on your iPhone or iPad, offline. Apple Intelligence or 7 open models, no account, no analytics.
+
+OnDeviceAI is an iPhone and iPad app. Version 2.0 has been on the App Store since 11 December 2026. It runs Apple Intelligence on compatible devices, or one of 7 open models downloaded from Hugging Face and run on the device with MLX. It requires iOS 26 or iPadOS 26, is free, and has no account, no server and no analytics.
+
+## Pages
+
+- [Features](https://monsiaz.github.io/ondevice_ai/en/features/): What OnDeviceAI 2.0 does today on an iPhone or iPad: chat offline, with Apple Intelligence or an open model, with no account and no tracking.
+- [Models](https://monsiaz.github.io/ondevice_ai/en/models/): The 17 open models of the OnDeviceAI catalogue, from 204 MB to 3.90 GB: size, memory needed, quality check and licence. 7 are in version 2.0.
+- [iPhone](https://monsiaz.github.io/ondevice_ai/en/devices/iphone/): The 21 iPhone models that run iOS 26: chip, memory (6, 8 and 12 GB), how many open models fit, and which ones support Apple Intelligence.
+- [iPad](https://monsiaz.github.io/ondevice_ai/en/devices/ipad/): The 20 iPad models that run iPadOS 26: chip, memory (3, 4, 6, 8 and 12 GB), how many open models fit, and which ones support Apple Intelligence.
+- [Guides](https://monsiaz.github.io/ondevice_ai/en/guides/): Practical guides to running a language model on an iPhone or iPad: choosing a model, memory, Apple Intelligence, working offline, licences.
+- [Comparisons](https://monsiaz.github.io/ondevice_ai/en/compare/): Four apps that run a language model on an iPhone, set next to OnDeviceAI: price, iOS version, engine and models, from App Store pages read in December 2026.
+- [Glossary](https://monsiaz.github.io/ondevice_ai/en/glossary/): Twelve terms you meet when you run a language model on an iPhone, from LLM and MLX to context window and conditional licence, each explained in a few lines.
+- [What's new](https://monsiaz.github.io/ondevice_ai/en/whats-new/): OnDeviceAI 2.0 has been on the App Store since 11 December 2026: Apple Intelligence, 7 open models, a new interface. And what comes next.
+- [Support](https://monsiaz.github.io/ondevice_ai/en/support/): How to get started with OnDeviceAI, answers to the questions people ask most, and how to reach the developer. Written for version 2.0 of the app.
+- [Privacy](https://monsiaz.github.io/ondevice_ai/en/privacy/): What OnDeviceAI stores, where it stores it, and the one case where the app uses the network: downloading a model you asked for. No account, no analytics.
+
+## Models
+
+- [LFM2 350M](https://monsiaz.github.io/ondevice_ai/en/models/lfm2-350m/): LFM2 350M by Liquid AI: 204 MB to download, 1.5 GB of memory needed, 19 of 30 on our quality check. Licence: LFM Open License v1.0.
+- [Qwen3.5 0.8B](https://monsiaz.github.io/ondevice_ai/en/models/qwen3-5-0-8b/): Qwen3.5 0.8B by Alibaba: 652 MB to download, 2.5 GB of memory needed, 19 of 30 on our quality check. Licence: Apache 2.0.
+- [LFM2.5 1.2B](https://monsiaz.github.io/ondevice_ai/en/models/lfm2-5-1-2b/): LFM2.5 1.2B by Liquid AI: 663 MB to download, 2.5 GB of memory needed, 27 of 30 on our quality check. Licence: LFM Open License v1.0.
+- [Llama 3.2 1B](https://monsiaz.github.io/ondevice_ai/en/models/llama-3-2-1b/): Llama 3.2 1B by Meta: 713 MB to download, 3 GB of memory needed, 23 of 30 on our quality check. Licence: Llama 3.2 Community License.
+- [Qwen2.5 Coder 1.5B](https://monsiaz.github.io/ondevice_ai/en/models/qwen2-5-coder-1-5b/): Qwen2.5 Coder 1.5B by Alibaba: 878 MB to download, 4 GB of memory needed, 23 of 30 on our quality check. Licence: Apache 2.0.
+- [Granite 4.0 1B](https://monsiaz.github.io/ondevice_ai/en/models/granite-4-0-1b/): Granite 4.0 1B by IBM: 927 MB to download, 3 GB of memory needed, 27 of 30 on our quality check. Licence: Apache 2.0.
+- [Qwen3 1.7B](https://monsiaz.github.io/ondevice_ai/en/models/qwen3-1-7b/): Qwen3 1.7B by Alibaba: 982 MB to download, 4 GB of memory needed, 23 of 30 on our quality check. Licence: Apache 2.0.
+- [SmolLM3 3B](https://monsiaz.github.io/ondevice_ai/en/models/smollm3-3b/): SmolLM3 3B by Hugging Face: 1.75 GB to download, 5 GB of memory needed, 28 of 30 on our quality check. Licence: Apache 2.0.
+- [Qwen3.5 2B](https://monsiaz.github.io/ondevice_ai/en/models/qwen3-5-2b/): Qwen3.5 2B by Alibaba: 1.75 GB to download, 4 GB of memory needed, 25 of 30 on our quality check. Licence: Apache 2.0.
+- [Llama 3.2 3B](https://monsiaz.github.io/ondevice_ai/en/models/llama-3-2-3b/): Llama 3.2 3B by Meta: 1.82 GB to download, 5 GB of memory needed, 29 of 30 on our quality check. Licence: Llama 3.2 Community License.
+- [Granite 4.1 3B](https://monsiaz.github.io/ondevice_ai/en/models/granite-4-1-3b/): Granite 4.1 3B by IBM: 2.13 GB to download, 5 GB of memory needed, 29 of 30 on our quality check. Licence: Apache 2.0.
+- [Qwen3 4B](https://monsiaz.github.io/ondevice_ai/en/models/qwen3-4b/): Qwen3 4B by Alibaba: 2.28 GB to download, 6 GB of memory needed, 27 of 30 on our quality check. Licence: Apache 2.0.
+- [Gemma 3n E2B](https://monsiaz.github.io/ondevice_ai/en/models/gemma-3n-e2b/): Gemma 3n E2B by Google: 2.54 GB to download, 8 GB of memory needed, 28 of 30 on our quality check. Licence: Gemma Terms of Use.
+- [Ministral 3 3B](https://monsiaz.github.io/ondevice_ai/en/models/ministral-3-3b/): Ministral 3 3B by Mistral AI: 2.78 GB to download, 6 GB of memory needed, 27 of 30 on our quality check. Licence: Apache 2.0.
+- [Qwen3.5 4B](https://monsiaz.github.io/ondevice_ai/en/models/qwen3-5-4b/): Qwen3.5 4B by Alibaba: 3.06 GB to download, 6.5 GB of memory needed, 28 of 30 on our quality check. Licence: Apache 2.0.
+- [Gemma 4 E2B](https://monsiaz.github.io/ondevice_ai/en/models/gemma-4-e2b/): Gemma 4 E2B by Google: 3.58 GB to download, 6 GB of memory needed, 27 of 30 on our quality check. Licence: Apache 2.0.
+- [Gemma 3n E4B](https://monsiaz.github.io/ondevice_ai/en/models/gemma-3n-e4b/): Gemma 3n E4B by Google: 3.90 GB to download, 9.5 GB of memory needed, 30 of 30 on our quality check. Licence: Gemma Terms of Use.

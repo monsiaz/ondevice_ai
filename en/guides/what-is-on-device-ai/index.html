@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What is on-device AI? | OnDeviceAI</title>
+<meta name="description" content="On-device AI means the model runs on your phone instead of a server. What changes for privacy, for offline use and for the quality of the answers.">
+<link rel="canonical" href="https://monsiaz.github.io/ondevice_ai/en/guides/what-is-on-device-ai/">
+<link rel="alternate" hreflang="en" href="https://monsiaz.github.io/ondevice_ai/en/guides/what-is-on-device-ai/">
+<link rel="alternate" hreflang="fr" href="https://monsiaz.github.io/ondevice_ai/fr/guides/ia-sur-l-appareil/">
+<link rel="alternate" hreflang="x-default" href="https://monsiaz.github.io/ondevice_ai/en/guides/what-is-on-device-ai/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OnDeviceAI">
+<meta property="og:locale" content="en_US">
+<meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/en/guides/what-is-on-device-ai/">
+<meta property="og:title" content="What is on-device AI? | OnDeviceAI">
+<meta property="og:description" content="On-device AI means the model runs on your phone instead of a server. What changes for privacy, for offline use and for the quality of the answers.">
+<meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/assets/og-guides-en.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A figure drawn with one line, standing on a ground line, next to the name OnDeviceAI.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDF3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1226" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/ondevice_ai/assets/favicon.png">
+<link rel="apple-touch-icon" href="/ondevice_ai/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/ondevice_ai/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OnDeviceAI", "item": "https://monsiaz.github.io/ondevice_ai/en/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://monsiaz.github.io/ondevice_ai/en/guides/"}, {"@type": "ListItem", "position": 3, "name": "On-device AI, explained with an iPhone", "item": "https://monsiaz.github.io/ondevice_ai/en/guides/what-is-on-device-ai/"}]}, {"@type": "Article", "headline": "On-device AI, explained with an iPhone", "description": "On-device AI means the model runs on your phone instead of a server. What changes for privacy, for offline use and for the quality of the answers.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "en", "author": {"@type": "Person", "name": "Simon Azoulay"}, "mainEntityOfPage": "https://monsiaz.github.io/ondevice_ai/en/guides/what-is-on-device-ai/", "image": "https://monsiaz.github.io/ondevice_ai/assets/og-guides-en.png"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Is on-device AI less capable than an online assistant?", "acceptedAnswer": {"@type": "Answer", "text": "The models are smaller, so yes for hard questions. For rephrasing, summarising and explaining, a small model is often enough. Try your own questions to judge."}}, {"@type": "Question", "name": "Is on-device AI safe from mistakes?", "acceptedAnswer": {"@type": "Answer", "text": "No. Where the model runs changes who can see your text. It does not change the fact that language models can be wrong."}}, {"@type": "Question", "name": "What do the technical words mean?", "acceptedAnswer": {"@type": "Answer", "text": "The glossary defines the terms used on this site, from token to quantization."}}]}]}</script>
+</head>
+<body class="guide">
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top">
+<a class="brand" href="/ondevice_ai/en/">OnDeviceAI</a>
+<nav aria-label="Sections"><ul><li><a href="/ondevice_ai/en/features/">Features</a></li><li><a href="/ondevice_ai/en/models/">Models</a></li><li><a href="/ondevice_ai/en/devices/iphone/">Devices</a></li><li><a href="/ondevice_ai/en/guides/" aria-current="true">Guides</a></li></ul></nav>
+<details class="lang"><summary aria-label="Language">English</summary><ul><li><a href="/ondevice_ai/en/guides/what-is-on-device-ai/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/ondevice_ai/fr/guides/ia-sur-l-appareil/" hreflang="fr" lang="fr">Français</a></li></ul></details>
+</header>
+<main id="main">
+<nav class="crumbs" aria-label="You are here"><ol><li><a href="/ondevice_ai/en/">OnDeviceAI</a></li><li><a href="/ondevice_ai/en/guides/">Guides</a></li><li aria-current="page">On-device AI, explained with an iPhone</li></ol></nav>
+<div class="title"><h1>On-device AI, explained with an iPhone</h1><img class="mark" src="/ondevice_ai/assets/mark.svg" width="84" height="70" alt=""></div>
+
+<div class="body">
+<p>On-device AI is a model that runs on the device you are holding. The calculation that produces the answer happens on the phone's own chip, not in a data centre.</p>
+<p>The opposite is usually called cloud AI: your text is sent to a server, the model runs there, and the answer comes back over the network.</p>
+<h2 id="what-happens-when-you-ask-a-question">What happens when you ask a question</h2>
+<p>Take a chat assistant on an iPhone.</p>
+<p>With a cloud assistant, your message leaves the phone. A company's servers receive it, run a very large model, and return the answer. The company can keep the message, depending on its terms.</p>
+<p>With an on-device assistant, the model is a file stored on the phone. Your message is turned into tokens, the chip computes the next token, then the next, and the answer appears. Nothing is sent, because there is nowhere to send it.</p>
+<h2 id="what-it-changes">What it changes</h2>
+<p><strong>Privacy.</strong> What you write stays where you wrote it. This is a property of the design, not a promise in a policy. OnDeviceAI has no server and no account, so there is no place where your conversations could be collected. See <a href="/ondevice_ai/en/features/privacy-by-design/">what stays on your iPhone</a>.</p>
+<p><strong>Offline use.</strong> No network is needed to answer. The assistant works on a plane. See <a href="/ondevice_ai/en/guides/ai-without-internet/">AI without internet</a>.</p>
+<p><strong>Cost.</strong> Nobody pays for servers, so there is no subscription to cover them. OnDeviceAI is free.</p>
+<h2 id="what-it-costs-you">What it costs you</h2>
+<p><strong>Smaller models.</strong> A phone has a few gigabytes of memory to share between the system, your apps and the model. The models that fit are far smaller than those in data centres. They handle everyday writing and explaining. They are weaker on long reasoning and on rare facts, and they make mistakes.</p>
+<p><strong>Your storage and your battery.</strong> The model takes space, and running it is work for the chip.</p>
+<p><strong>No fresh information.</strong> A model on the device knows its training text. It does not browse.</p>
+<p><strong>Limits set by the device.</strong> Which models you can run depends on your memory. The guide to <a href="/ondevice_ai/en/guides/iphone-ram/">iPhone memory</a> lists it model by model.</p>
+<h2 id="two-kinds-of-on-device-model-on-an-iphone">Two kinds of on-device model on an iPhone</h2>
+<p><strong>The one Apple built in.</strong> Apple Intelligence includes a language model that is part of the system on <a href="/ondevice_ai/en/guides/apple-intelligence-supported-devices/">supported devices</a>. Apps can ask it for a reply. OnDeviceAI does this when you choose Apple Intelligence, and there is nothing to download.</p>
+<p><strong>Open models you download.</strong> Publishers such as Meta, Alibaba, Google and Hugging Face release models whose files anyone can download. OnDeviceAI offers 7 of them and runs them with MLX, Apple's framework for machine learning on Apple silicon. The <a href="/ondevice_ai/en/models/">model catalogue</a> gives each one's size, memory and licence.</p>
+<h2 id="how-to-tell-if-an-app-is-really-on-device">How to tell if an app is really on-device</h2>
+<p>A simple test: download what the app asks for, turn on Airplane Mode, and ask a question. If it answers, the model is on the device.</p>
+<p>Then look at what the app asks of you. An account, or a privacy label that lists collected data, means something is going to a server, even if it is not your conversations.</p>
+<h3 class="question" id="is-on-device-ai-less-capable-than-an-online-assistant">Is on-device AI less capable than an online assistant?</h3>
+<p>The models are smaller, so yes for hard questions. For rephrasing, summarising and explaining, a small model is often enough. Try your own questions to judge.</p>
+<h3 class="question" id="is-on-device-ai-safe-from-mistakes">Is on-device AI safe from mistakes?</h3>
+<p>No. Where the model runs changes who can see your text. It does not change the fact that language models can be wrong.</p>
+<h3 class="question" id="what-do-the-technical-words-mean">What do the technical words mean?</h3>
+<p>The <a href="/ondevice_ai/en/glossary/">glossary</a> defines the terms used on this site, from token to quantization.</p>
+<aside class="related"><h2>Read next</h2><ul class="links"><li><a href="/ondevice_ai/en/guides/ai-without-internet/">Using an AI assistant with no connection</a></li><li><a href="/ondevice_ai/en/guides/run-llm-on-iphone/">Run a language model on your iPhone, step by step</a></li><li><a href="/ondevice_ai/en/glossary/">Glossary</a></li><li><a href="/ondevice_ai/en/features/privacy-by-design/">What stays on your iPhone</a></li></ul></aside>
+<p class="updated">Updated on 11 December 2026</p>
+</div>
+</main>
+<footer class="bottom">
+<nav aria-label="More pages"><ul><li><a href="/ondevice_ai/en/compare/">Comparisons</a></li><li><a href="/ondevice_ai/en/glossary/">Glossary</a></li><li><a href="/ondevice_ai/en/whats-new/">What's new</a></li><li><a href="/ondevice_ai/en/support/">Support</a></li><li><a href="/ondevice_ai/en/privacy/">Privacy</a></li><li><a href="/ondevice_ai/en/terms/">Terms</a></li></ul></nav>
+<ul class="langs"><li><a href="/ondevice_ai/en/guides/what-is-on-device-ai/" hreflang="en" lang="en" aria-current="true">English</a></li><li><a href="/ondevice_ai/fr/guides/ia-sur-l-appareil/" hreflang="fr" lang="fr">Français</a></li></ul>
+<ul class="meta"><li><a href="/ondevice_ai/sitemap.xml">Sitemap</a></li><li><a href="https://github.com/monsiaz/ondevice_ai" rel="noopener">Source and data on GitHub</a></li><li><a href="https://apps.apple.com/app/ondeviceai/id6753147230" rel="noopener">App Store</a></li></ul>
+<p>© 2026 Simon Azoulay. These pages set no cookie and load no analytics script.</p>
+<p>iPhone, iPad and Apple Intelligence are trademarks of Apple Inc. Model and app names belong to their owners. OnDeviceAI is not affiliated with them.</p>
+</footer>
+</body>
+</html>

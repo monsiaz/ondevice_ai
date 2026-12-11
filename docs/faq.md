@@ -29,7 +29,7 @@ On your device. Conversations and settings are stored by the app, and downloaded
 - A model: on the Models screen, tap the trash icon next to a downloaded model.
 - Everything: delete the app. That removes conversations, settings and models.
 
-The same steps are on https://monsiaz.github.io/ondevice_ai/choices.html.
+The same steps are on https://monsiaz.github.io/ondevice_ai/en/your-choices/.
 
 ## How do I report a wrong or inappropriate answer?
 

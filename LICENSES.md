@@ -17,7 +17,7 @@ Each model you download in the app has its own licence, shown on its Hugging Fac
 
 ## This website
 
-The pages use GSAP 3.15.1 (core, ScrollTrigger and DrawSVG) for the line animation. The files are in `vendor/gsap/`, with the GSAP standard licence in `vendor/gsap/LICENSE.txt`. The site loads no font and no script from another host.
+The pages are static HTML built by the generator in `site/`, which uses the Python standard library only. They run no script and load no font, script or image from another host.
 
 ## The app
 
