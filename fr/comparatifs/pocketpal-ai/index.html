@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PocketPal AI et OnDeviceAI comparés (décembre 2026)</title>
+<meta name="description" content="PocketPal AI et OnDeviceAI côte à côte : des fichiers GGUF pris sur Hugging Face, ou une courte liste testée et exécutée avec MLX. Lu le 11 décembre 2026.">
+<link rel="canonical" href="https://monsiaz.github.io/ondevice_ai/fr/comparatifs/pocketpal-ai/">
+<link rel="alternate" hreflang="en" href="https://monsiaz.github.io/ondevice_ai/en/compare/pocketpal-ai/">
+<link rel="alternate" hreflang="fr" href="https://monsiaz.github.io/ondevice_ai/fr/comparatifs/pocketpal-ai/">
+<link rel="alternate" hreflang="x-default" href="https://monsiaz.github.io/ondevice_ai/en/compare/pocketpal-ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="OnDeviceAI">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/fr/comparatifs/pocketpal-ai/">
+<meta property="og:title" content="PocketPal AI et OnDeviceAI comparés (décembre 2026)">
+<meta property="og:description" content="PocketPal AI et OnDeviceAI côte à côte : des fichiers GGUF pris sur Hugging Face, ou une courte liste testée et exécutée avec MLX. Lu le 11 décembre 2026.">
+<meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/assets/og-compare-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un personnage tracé d&#x27;un seul trait, debout sur une ligne de sol, à côté du nom OnDeviceAI.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDF3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1226" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/ondevice_ai/assets/favicon.png">
+<link rel="apple-touch-icon" href="/ondevice_ai/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/ondevice_ai/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OnDeviceAI", "item": "https://monsiaz.github.io/ondevice_ai/fr/"}, {"@type": "ListItem", "position": 2, "name": "Comparatifs", "item": "https://monsiaz.github.io/ondevice_ai/fr/comparatifs/"}, {"@type": "ListItem", "position": 3, "name": "OnDeviceAI ou PocketPal AI : ce qui change", "item": "https://monsiaz.github.io/ondevice_ai/fr/comparatifs/pocketpal-ai/"}]}]}</script>
+</head>
+<body class="compare">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<a class="brand" href="/ondevice_ai/fr/">OnDeviceAI</a>
+<nav aria-label="Rubriques"><ul><li><a href="/ondevice_ai/fr/fonctionnalites/">Fonctions</a></li><li><a href="/ondevice_ai/fr/modeles/">Modèles</a></li><li><a href="/ondevice_ai/fr/appareils/iphone/">Appareils</a></li><li><a href="/ondevice_ai/fr/guides/">Guides</a></li></ul></nav>
+<details class="lang"><summary aria-label="Langue">Français</summary><ul><li><a href="/ondevice_ai/en/compare/pocketpal-ai/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/comparatifs/pocketpal-ai/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul></details>
+</header>
+<main id="main">
+<nav class="crumbs" aria-label="Vous êtes ici"><ol><li><a href="/ondevice_ai/fr/">OnDeviceAI</a></li><li><a href="/ondevice_ai/fr/comparatifs/">Comparatifs</a></li><li aria-current="page">OnDeviceAI ou PocketPal AI : ce qui change</li></ol></nav>
+<div class="title"><h1>OnDeviceAI ou PocketPal AI : ce qui change</h1><img class="mark" src="/ondevice_ai/assets/mark.svg" width="84" height="70" alt=""></div>
+
+<div class="body">
+<p>PocketPal AI et OnDeviceAI sont gratuites, et toutes deux discutent hors ligne une fois le modèle sur l'appareil. La différence tient à l'origine des modèles. Le tableau reprend ce que dit aujourd'hui chaque fiche App Store.</p>
+<h2 id="ce-que-disent-les-fiches-app-store">Ce que disent les fiches App Store</h2>
+<div class="table" role="region" tabindex="0"><table><thead><tr><th scope="col">Point</th><th scope="col">OnDeviceAI</th><th scope="col">PocketPal AI</th></tr></thead><tbody><tr><th scope="row">Éditeur</th><td>Simon Azoulay</td><td>Gooya UG (haftungsbeschraenkt)</td></tr><tr><th scope="row">Prix</th><td>Gratuit</td><td>Gratuit</td></tr><tr><th scope="row">Système requis</th><td>iOS 26</td><td>iOS 15.1</td></tr><tr><th scope="row">Taille de l'app</th><td>32 Mo</td><td>151 Mo</td></tr><tr><th scope="row">Format des modèles</th><td>MLX, ou Apple Intelligence sans rien télécharger</td><td>GGUF, d'après sa description</td></tr><tr><th scope="row">Choix d'un modèle</th><td>7 modèles ouverts listés dans l'app : Llama 3.2 1B, Qwen3 1.7B, SmolLM3 3B, Qwen3.5 2B, Llama 3.2 3B, Qwen3 4B et Gemma 3n E2B</td><td>Recherche de fichiers GGUF sur Hugging Face depuis l'app, d'après sa description</td></tr><tr><th scope="row">Langues de l'interface</th><td>anglais, français, espagnol et allemand</td><td>anglais</td></tr><tr><th scope="row">Dernière version</th><td>2.0, 11 décembre 2026</td><td>v1.25.1, 5 décembre 2026</td></tr></tbody></table></div>
+<h2 id="ce-qui-change-en-pratique">Ce qui change en pratique</h2>
+<p>PocketPal AI vous laisse chercher sur Hugging Face et télécharger le fichier GGUF de votre choix, et fonctionne à partir d'iOS 15.1. Le choix est large, et c'est vous qui le faites. OnDeviceAI prend l'autre chemin : une liste courte, chaque modèle vérifié avant d'y entrer, avec sa taille et la mémoire qu'il demande affichées avant le téléchargement. L'app vous prévient quand un modèle ne tient pas sur votre appareil. Les deux formats sont expliqués dans <a href="/ondevice_ai/fr/guides/mlx-et-gguf/">MLX et GGUF sur iPhone</a>.</p>
+<h2 id="sources-et-limites">Sources et limites</h2>
+<p class="note">Lu sur l'App Store américain le 11 décembre 2026 : <a href="https://apps.apple.com/us/app/pocketpal-ai/id6502579498">PocketPal AI</a>. Les chiffres d'OnDeviceAI viennent de sa propre fiche App Store et du catalogue de ce site.</p>
+<p class="note">PocketPal AI et les autres noms cités sur cette page appartiennent à leurs propriétaires. OnDeviceAI n'est affiliée à aucun d'eux. Aucune app concurrente n'a été installée pour écrire cette page : la comparaison se limite aux faits publics et ne dit rien de la qualité des réponses.</p>
+<aside class="related"><h2>À lire ensuite</h2><ul class="links"><li><a href="/ondevice_ai/fr/comparatifs/locally-ai/">OnDeviceAI ou Locally AI : ce qui change</a></li><li><a href="/ondevice_ai/fr/comparatifs/private-llm/">OnDeviceAI ou Private LLM : ce qui change</a></li><li><a href="/ondevice_ai/fr/comparatifs/enclave-ai/">OnDeviceAI ou Enclave : ce qui change</a></li><li><a href="/ondevice_ai/fr/fonctionnalites/bibliotheque-de-modeles/">Choisissez un modèle à la mesure de votre appareil</a></li></ul></aside>
+<p class="updated">Mis à jour le 11 décembre 2026</p>
+</div>
+</main>
+<footer class="bottom">
+<nav aria-label="Autres pages"><ul><li><a href="/ondevice_ai/fr/comparatifs/">Comparatifs</a></li><li><a href="/ondevice_ai/fr/glossaire/">Glossaire</a></li><li><a href="/ondevice_ai/fr/nouveautes/">Nouveautés</a></li><li><a href="/ondevice_ai/fr/assistance/">Assistance</a></li><li><a href="/ondevice_ai/fr/confidentialite/">Confidentialité</a></li><li><a href="/ondevice_ai/fr/conditions/">Conditions</a></li></ul></nav>
+<ul class="langs"><li><a href="/ondevice_ai/en/compare/pocketpal-ai/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/comparatifs/pocketpal-ai/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul>
+<ul class="meta"><li><a href="/ondevice_ai/sitemap.xml">Plan du site</a></li><li><a href="https://github.com/monsiaz/ondevice_ai" rel="noopener">Sources et données sur GitHub</a></li><li><a href="https://apps.apple.com/app/ondeviceai/id6753147230" rel="noopener">App Store</a></li></ul>
+<p>© 2026 Simon Azoulay. Ces pages ne déposent aucun cookie et ne chargent aucun script de mesure d'audience.</p>
+<p>iPhone, iPad et Apple Intelligence sont des marques d'Apple Inc. Les noms de modèles et d'apps appartiennent à leurs propriétaires. OnDeviceAI n'est affiliée à aucun d'eux.</p>
+</footer>
+</body>
+</html>

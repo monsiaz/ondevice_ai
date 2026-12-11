@@ -1,0 +1,18 @@
+{
+  "iphone": [
+    {"slug": "iphone-18-pro", "label": "iPhone 18 Pro", "devices": ["iPhone 18 Pro", "iPhone 18 Pro Max"]},
+    {"slug": "iphone-duo", "label": "iPhone Duo", "devices": ["iPhone Duo"]},
+    {"slug": "iphone-17-pro", "label": "iPhone 17 Pro", "devices": ["iPhone 17 Pro", "iPhone 17 Pro Max"]},
+    {"slug": "iphone-17", "label": "iPhone 17", "devices": ["iPhone 17"]},
+    {"slug": "iphone-16-pro", "label": "iPhone 16 Pro", "devices": ["iPhone 16 Pro", "iPhone 16 Pro Max"]},
+    {"slug": "iphone-16", "label": "iPhone 16", "devices": ["iPhone 16", "iPhone 16 Plus"]},
+    {"slug": "iphone-15-pro", "label": "iPhone 15 Pro", "devices": ["iPhone 15 Pro", "iPhone 15 Pro Max"]},
+    {"slug": "iphone-15-and-14", "label": "iPhone 15 and iPhone 14", "devices": ["iPhone 15", "iPhone 15 Plus", "iPhone 14 Pro", "iPhone 14 Pro Max", "iPhone 14", "iPhone 14 Plus"]}
+  ],
+  "ipad": [
+    {"slug": "ipad-pro", "label": "iPad Pro", "prefix": "iPad Pro ("},
+    {"slug": "ipad-air", "label": "iPad Air", "prefix": "iPad Air ("},
+    {"slug": "ipad-mini", "label": "iPad mini", "prefix": "iPad mini ("},
+    {"slug": "ipad-standard", "label": "iPad (standard)", "prefix": "iPad ("}
+  ]
+}

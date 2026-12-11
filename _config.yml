@@ -1,0 +1,4 @@
+exclude:
+  - site
+  - Packages
+  - scripts

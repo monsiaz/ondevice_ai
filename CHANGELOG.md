@@ -62,6 +62,10 @@ These entries come from files that were in this repository before 2026-12-10 and
 
 ### 2026-12-11
 
+- Replaced the four hand-written pages with a site built by a small generator in `site/`: English and French, one page per model and per device range from `data/catalog.json`, guides, comparisons, glossary, version history and legal pages. The old addresses `index.html`, `privacy.html`, `support.html` and `choices.html` relay to the new pages.
+- Added `data/release.json`, the version that is live on the App Store, and `site/refresh_release.py` to refresh it. The pages present anything from a later version as coming.
+- Removed GSAP and the scroll animation: the pages run no script.
+- Refreshed `data/catalog.json` to 17 models and added `data/catalog.sources.md`.
 - Added `data/catalog.json`, `data/quality-questions.json` and `data/README.md`: the model and device data the app reads, and how each figure was obtained.
 - Added `scripts/validate-catalog.py` and a workflow that runs it.
 - Added `Packages/OnDeviceAICore`, a Swift package with the `Inference`, `ModelCatalog`, `ModelStore` and `Conversations` modules and their tests, and a workflow that builds and tests it.

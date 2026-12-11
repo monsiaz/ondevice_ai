@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IA sans internet : ce qui marche hors ligne | OnDeviceAI</title>
+<meta name="description" content="Une IA sans internet existe : le modèle est stocké sur l&#x27;iPhone et y écrit ses réponses. Ce qui fonctionne hors ligne, ce qui demande encore le réseau.">
+<link rel="canonical" href="https://monsiaz.github.io/ondevice_ai/fr/guides/ia-sans-internet/">
+<link rel="alternate" hreflang="en" href="https://monsiaz.github.io/ondevice_ai/en/guides/ai-without-internet/">
+<link rel="alternate" hreflang="fr" href="https://monsiaz.github.io/ondevice_ai/fr/guides/ia-sans-internet/">
+<link rel="alternate" hreflang="x-default" href="https://monsiaz.github.io/ondevice_ai/en/guides/ai-without-internet/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="OnDeviceAI">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="https://monsiaz.github.io/ondevice_ai/fr/guides/ia-sans-internet/">
+<meta property="og:title" content="IA sans internet : ce qui marche hors ligne | OnDeviceAI">
+<meta property="og:description" content="Une IA sans internet existe : le modèle est stocké sur l&#x27;iPhone et y écrit ses réponses. Ce qui fonctionne hors ligne, ce qui demande encore le réseau.">
+<meta property="og:image" content="https://monsiaz.github.io/ondevice_ai/assets/og-guides-fr.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Un personnage tracé d&#x27;un seul trait, debout sur une ligne de sol, à côté du nom OnDeviceAI.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#E9EDF3" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0B1226" media="(prefers-color-scheme: dark)">
+<link rel="icon" type="image/png" href="/ondevice_ai/assets/favicon.png">
+<link rel="apple-touch-icon" href="/ondevice_ai/assets/apple-touch-icon.png">
+<link rel="stylesheet" href="/ondevice_ai/assets/site.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "OnDeviceAI", "item": "https://monsiaz.github.io/ondevice_ai/fr/"}, {"@type": "ListItem", "position": 2, "name": "Guides", "item": "https://monsiaz.github.io/ondevice_ai/fr/guides/"}, {"@type": "ListItem", "position": 3, "name": "Utiliser un assistant d'IA sans connexion", "item": "https://monsiaz.github.io/ondevice_ai/fr/guides/ia-sans-internet/"}]}, {"@type": "Article", "headline": "Utiliser un assistant d'IA sans connexion", "description": "Une IA sans internet existe : le modèle est stocké sur l'iPhone et y écrit ses réponses. Ce qui fonctionne hors ligne, ce qui demande encore le réseau.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "inLanguage": "fr", "author": {"@type": "Person", "name": "Simon Azoulay"}, "mainEntityOfPage": "https://monsiaz.github.io/ondevice_ai/fr/guides/ia-sans-internet/", "image": "https://monsiaz.github.io/ondevice_ai/assets/og-guides-fr.png"}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Existe-t-il une IA gratuite sans internet ?", "acceptedAnswer": {"@type": "Answer", "text": "OnDeviceAI est gratuite, et les modèles qu'elle propose se téléchargent sans frais. Chaque modèle garde la licence de son éditeur, expliquée dans le guide sur les licences des modèles."}}, {"@type": "Question", "name": "L'app se connecte-t-elle en cachette ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Elle n'a ni serveur, ni compte, ni mesure d'audience. Le réseau sert uniquement à télécharger un modèle quand vous le demandez. La page fonctionne hors ligne le détaille."}}, {"@type": "Question", "name": "Quels appareils peuvent le faire ?", "acceptedAnswer": {"@type": "Answer", "text": "Ceux qui acceptent iOS 26 ou iPadOS 26. La page ce que votre iPhone peut faire tourner indique les modèles possibles pour chacun."}}]}]}</script>
+</head>
+<body class="guide">
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="top">
+<a class="brand" href="/ondevice_ai/fr/">OnDeviceAI</a>
+<nav aria-label="Rubriques"><ul><li><a href="/ondevice_ai/fr/fonctionnalites/">Fonctions</a></li><li><a href="/ondevice_ai/fr/modeles/">Modèles</a></li><li><a href="/ondevice_ai/fr/appareils/iphone/">Appareils</a></li><li><a href="/ondevice_ai/fr/guides/" aria-current="true">Guides</a></li></ul></nav>
+<details class="lang"><summary aria-label="Langue">Français</summary><ul><li><a href="/ondevice_ai/en/guides/ai-without-internet/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/guides/ia-sans-internet/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul></details>
+</header>
+<main id="main">
+<nav class="crumbs" aria-label="Vous êtes ici"><ol><li><a href="/ondevice_ai/fr/">OnDeviceAI</a></li><li><a href="/ondevice_ai/fr/guides/">Guides</a></li><li aria-current="page">Utiliser un assistant d'IA sans connexion</li></ol></nav>
+<div class="title"><h1>Utiliser un assistant d'IA sans connexion</h1><img class="mark" src="/ondevice_ai/assets/mark.svg" width="84" height="70" alt=""></div>
+
+<div class="body">
+<p>La plupart des assistants d'IA envoient votre question à un serveur, qui calcule la réponse et la renvoie. Sans réseau, ils ne répondent plus. Une IA peut pourtant fonctionner sans internet, à une condition : que le modèle soit sur l'appareil. C'est ce que fait OnDeviceAI sur iPhone et iPad.</p>
+<h2 id="comment-c-est-possible">Comment c'est possible</h2>
+<p>Un modèle de langage est un gros fichier de nombres. Pour répondre, il faut le charger en mémoire et faire tourner le calcul. Un iPhone récent en est capable avec les petits modèles : la puce calcule, la mémoire contient le modèle, et aucun serveur n'intervient. Le guide <a href="/ondevice_ai/fr/guides/ia-sur-l-appareil/">l'IA sur l'appareil</a> explique le principe plus en détail.</p>
+<h2 id="ce-qui-fonctionne-hors-ligne">Ce qui fonctionne hors ligne</h2>
+<p>Une fois un modèle sur votre appareil, tout le reste se passe sans connexion :</p>
+<ul><li>poser une question et lire la réponse, qui s'affiche au fil de l'écriture ;</li><li>rouvrir une ancienne conversation et chercher dans l'historique ;</li><li>changer de modèle parmi ceux déjà téléchargés ;</li><li>régler vos instructions personnalisées et le thème.</li></ul>
+<p>Mode avion, tunnel, zone blanche : la discussion continue. Vous pouvez le vérifier vous-même en coupant le Wi-Fi et les données mobiles.</p>
+<h2 id="ce-qui-demande-le-reseau">Ce qui demande le réseau</h2>
+<p>Une seule chose : télécharger un modèle. Les fichiers viennent de Hugging Face, et pèsent de 713 Mo à 2,54 Go selon le modèle. Faites-le avant de partir, de préférence en Wi-Fi.</p>
+<p>Sur un <a href="/ondevice_ai/fr/guides/apple-intelligence-appareils-compatibles/">appareil compatible avec Apple Intelligence</a>, vous pouvez aussi utiliser le modèle intégré par Apple, sans aucun téléchargement dans l'app.</p>
+<h2 id="les-limites-a-connaitre">Les limites à connaître</h2>
+<p>Un modèle hors ligne ne sait que ce qu'il a appris pendant son entraînement. Il ne consulte pas le web : pas de météo, pas d'actualité, pas de prix du jour. Si vous lui demandez un fait récent, il peut répondre quand même, et se tromper.</p>
+<p>Il est aussi plus petit que les modèles des grands services en ligne. Il rend service pour écrire, reformuler, expliquer, traduire. Il se trompe plus souvent sur les calculs et les raisonnements longs. Vérifiez ce qui compte.</p>
+<h2 id="preparer-un-trajet-sans-reseau">Préparer un trajet sans réseau</h2>
+<ol><li>Installez l'app et ouvrez Gérer les modèles depuis le menu du modèle.</li><li>Téléchargez le modèle que l'app recommande pour votre appareil. <a href="/ondevice_ai/fr/modeles/llama-3-2-1b/">Llama 3.2 1B</a>, par exemple, pèse 713 Mo.</li><li>Touchez Utiliser, puis posez une question pour vérifier que tout marche.</li><li>Passez en mode avion et recommencez. Si la réponse arrive, vous êtes prêt.</li></ol>
+<h3 class="question" id="existe-t-il-une-ia-gratuite-sans-internet">Existe-t-il une IA gratuite sans internet ?</h3>
+<p>OnDeviceAI est gratuite, et les modèles qu'elle propose se téléchargent sans frais. Chaque modèle garde la licence de son éditeur, expliquée dans le guide sur <a href="/ondevice_ai/fr/guides/licences-des-modeles/">les licences des modèles</a>.</p>
+<h3 class="question" id="l-app-se-connecte-t-elle-en-cachette">L'app se connecte-t-elle en cachette ?</h3>
+<p>Non. Elle n'a ni serveur, ni compte, ni mesure d'audience. Le réseau sert uniquement à télécharger un modèle quand vous le demandez. La page <a href="/ondevice_ai/fr/fonctionnalites/hors-ligne/">fonctionne hors ligne</a> le détaille.</p>
+<h3 class="question" id="quels-appareils-peuvent-le-faire">Quels appareils peuvent le faire ?</h3>
+<p>Ceux qui acceptent iOS 26 ou iPadOS 26. La page <a href="/ondevice_ai/fr/appareils/iphone/">ce que votre iPhone peut faire tourner</a> indique les modèles possibles pour chacun.</p>
+<aside class="related"><h2>À lire ensuite</h2><ul class="links"><li><a href="/ondevice_ai/fr/fonctionnalites/hors-ligne/">En avion, dans le métro, partout</a></li><li><a href="/ondevice_ai/fr/guides/ia-sur-l-appareil/">L'IA sur l'appareil, expliquée avec un iPhone</a></li><li><a href="/ondevice_ai/fr/guides/llm-sur-iphone/">Un modèle de langage sur votre iPhone, étape par étape</a></li><li><a href="/ondevice_ai/fr/guides/ia-sans-compte/">Un assistant qui ne sait pas qui vous êtes</a></li></ul></aside>
+<p class="updated">Mis à jour le 11 décembre 2026</p>
+</div>
+</main>
+<footer class="bottom">
+<nav aria-label="Autres pages"><ul><li><a href="/ondevice_ai/fr/comparatifs/">Comparatifs</a></li><li><a href="/ondevice_ai/fr/glossaire/">Glossaire</a></li><li><a href="/ondevice_ai/fr/nouveautes/">Nouveautés</a></li><li><a href="/ondevice_ai/fr/assistance/">Assistance</a></li><li><a href="/ondevice_ai/fr/confidentialite/">Confidentialité</a></li><li><a href="/ondevice_ai/fr/conditions/">Conditions</a></li></ul></nav>
+<ul class="langs"><li><a href="/ondevice_ai/en/guides/ai-without-internet/" hreflang="en" lang="en">English</a></li><li><a href="/ondevice_ai/fr/guides/ia-sans-internet/" hreflang="fr" lang="fr" aria-current="true">Français</a></li></ul>
+<ul class="meta"><li><a href="/ondevice_ai/sitemap.xml">Plan du site</a></li><li><a href="https://github.com/monsiaz/ondevice_ai" rel="noopener">Sources et données sur GitHub</a></li><li><a href="https://apps.apple.com/app/ondeviceai/id6753147230" rel="noopener">App Store</a></li></ul>
+<p>© 2026 Simon Azoulay. Ces pages ne déposent aucun cookie et ne chargent aucun script de mesure d'audience.</p>
+<p>iPhone, iPad et Apple Intelligence sont des marques d'Apple Inc. Les noms de modèles et d'apps appartiennent à leurs propriétaires. OnDeviceAI n'est affiliée à aucun d'eux.</p>
+</footer>
+</body>
+</html>

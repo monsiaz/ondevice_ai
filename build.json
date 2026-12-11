@@ -1,0 +1,38 @@
+{
+  "base": "https://monsiaz.github.io/ondevice_ai",
+  "liveVersion": "2.0",
+  "catalogDay": "2026-12-11",
+  "models": 17,
+  "pages": {
+    "en": {
+      "total": 66,
+      "byKind": {
+        "compare": 4,
+        "device": 12,
+        "family": 5,
+        "feature": 4,
+        "guide": 10,
+        "home": 1,
+        "hub": 6,
+        "legal": 4,
+        "model": 17,
+        "reference": 3
+      }
+    },
+    "fr": {
+      "total": 66,
+      "byKind": {
+        "compare": 4,
+        "device": 12,
+        "family": 5,
+        "feature": 4,
+        "guide": 10,
+        "home": 1,
+        "hub": 6,
+        "legal": 4,
+        "model": 17,
+        "reference": 3
+      }
+    }
+  }
+}
