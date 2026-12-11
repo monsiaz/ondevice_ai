@@ -6,6 +6,7 @@ The parts of OnDeviceAI that are published as source: a Swift package with no de
 |---|---|
 | `Inference` | The contract both engines implement: the choice of engine, the turns of a conversation, the stream of generation events, the failure type and the reply style. |
 | `ModelCatalog` | Decoding and validation of `data/catalog.json`, eligibility of a model by device memory, devices and chips, and the speed figure of a model on a device. One test decodes the catalog published in this repository. |
+| `ModelStore` | The state of each model on the device (not downloaded, downloading, paused, downloaded, failed, not enough space) and the library that drives it through a downloader protocol. The tests use a fake downloader; the real one is not published. |
 
 ## Build and test
 

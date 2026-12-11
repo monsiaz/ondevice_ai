@@ -7,12 +7,15 @@ let package = Package(
     products: [
         .library(name: "Inference", targets: ["Inference"]),
         .library(name: "ModelCatalog", targets: ["ModelCatalog"]),
+        .library(name: "ModelStore", targets: ["ModelStore"]),
     ],
     targets: [
         .target(name: "Inference"),
         .target(name: "ModelCatalog"),
+        .target(name: "ModelStore"),
         .testTarget(name: "InferenceTests", dependencies: ["Inference"]),
         .testTarget(name: "ModelCatalogTests", dependencies: ["ModelCatalog"]),
+        .testTarget(name: "ModelStoreTests", dependencies: ["ModelStore"]),
     ],
     swiftLanguageModes: [.v6]
 )
