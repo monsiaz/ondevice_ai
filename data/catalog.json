@@ -618,45 +618,6 @@
       "publishedSpeeds": []
     },
     {
-      "id": "mlx-community/LFM2-700M-4bit",
-      "name": "LFM2 700M",
-      "publisher": "Liquid AI",
-      "family": "LFM",
-      "parameterCount": "700M",
-      "quantization": "4-bit",
-      "downloadBytes": 422676864,
-      "minimumMemoryBytes": 2684354560,
-      "contextTokens": 128000,
-      "license": {
-        "name": "LFM Open License v1.0",
-        "url": "https://www.liquid.ai/lfm-license",
-        "terms": "conditional"
-      },
-      "languages": [
-        "en",
-        "ar",
-        "zh",
-        "fr",
-        "de",
-        "ja",
-        "ko",
-        "es"
-      ],
-      "strengths": [
-        "general",
-        "fast"
-      ],
-      "summaryKey": "catalog.lfm2_700m.summary",
-      "benchmark": {
-        "qualityPassed": 22,
-        "qualityTotal": 30,
-        "tokensPerSecond": 565.0,
-        "peakMemoryBytes": 1315947744
-      },
-      "languageWeightBytes": 417790464,
-      "publishedSpeeds": []
-    },
-    {
       "id": "mlx-community/Qwen3.5-0.8B-4bit",
       "name": "Qwen3.5 0.8B",
       "publisher": "Alibaba",
@@ -782,8 +743,7 @@
       },
       "languages": [],
       "strengths": [
-        "general",
-        "fast"
+        "general"
       ],
       "summaryKey": "catalog.granite_4_0_1b.summary",
       "benchmark": {
@@ -894,54 +854,6 @@
         "peakMemoryBytes": 2177959592
       },
       "languageWeightBytes": 1059315904,
-      "publishedSpeeds": []
-    },
-    {
-      "id": "LiquidAI/LFM2.5-2.6B-MLX-4bit",
-      "name": "LFM2.5 2.6B",
-      "publisher": "Liquid AI",
-      "family": "LFM",
-      "parameterCount": "2.6B",
-      "quantization": "4-bit",
-      "downloadBytes": 1601108840,
-      "minimumMemoryBytes": 4831838208,
-      "contextTokens": 131072,
-      "license": {
-        "name": "LFM Open License v1.0",
-        "url": "https://www.liquid.ai/lfm-license",
-        "terms": "conditional"
-      },
-      "languages": [
-        "ar",
-        "zh",
-        "en",
-        "fr",
-        "de",
-        "hi",
-        "id",
-        "it",
-        "ja",
-        "ko",
-        "pl",
-        "pt",
-        "ru",
-        "es",
-        "th",
-        "vi"
-      ],
-      "strengths": [
-        "general",
-        "reasoning",
-        "multilingual"
-      ],
-      "summaryKey": "catalog.lfm2_5_2_6b.summary",
-      "benchmark": {
-        "qualityPassed": 29,
-        "qualityTotal": 30,
-        "tokensPerSecond": 237.9,
-        "peakMemoryBytes": 2554759496
-      },
-      "languageWeightBytes": 1583085568,
       "publishedSpeeds": []
     },
     {
@@ -1069,67 +981,6 @@
       "publishedSpeeds": []
     },
     {
-      "id": "mlx-community/Phi-4-mini-instruct-4bit",
-      "name": "Phi-4 mini",
-      "publisher": "Microsoft",
-      "family": "Phi",
-      "parameterCount": "3.8B",
-      "quantization": "4-bit",
-      "downloadBytes": 2177574851,
-      "minimumMemoryBytes": 6442450944,
-      "contextTokens": 131072,
-      "license": {
-        "name": "MIT",
-        "url": "https://opensource.org/license/mit",
-        "terms": "permissive"
-      },
-      "languages": [
-        "ar",
-        "zh",
-        "cs",
-        "da",
-        "nl",
-        "en",
-        "fi",
-        "fr",
-        "de",
-        "he",
-        "hu",
-        "it",
-        "ja",
-        "ko",
-        "no",
-        "pl",
-        "pt",
-        "ru",
-        "es",
-        "sv",
-        "th",
-        "tr",
-        "uk"
-      ],
-      "strengths": [
-        "general",
-        "multilingual"
-      ],
-      "summaryKey": "catalog.phi_4_mini.summary",
-      "benchmark": {
-        "qualityPassed": 26,
-        "qualityTotal": 30,
-        "tokensPerSecond": 174.1,
-        "peakMemoryBytes": 3407481544
-      },
-      "languageWeightBytes": 2158049280,
-      "publishedSpeeds": [
-        {
-          "device": "iPhone 17 Pro",
-          "tokensPerSecond": 29.3,
-          "source": "apple-silicon-llm-bench",
-          "url": "https://github.com/john-rocky/apple-silicon-llm-bench/blob/main/LEADERBOARD.md"
-        }
-      ]
-    },
-    {
       "id": "mlx-community/Qwen3-4B-4bit",
       "name": "Qwen3 4B",
       "publisher": "Alibaba",
@@ -1212,36 +1063,6 @@
         "peakMemoryBytes": 3152988968
       },
       "languageWeightBytes": 1929050112,
-      "publishedSpeeds": []
-    },
-    {
-      "id": "mlx-community/gemma-3-4b-it-qat-4bit",
-      "name": "Gemma 3 4B",
-      "publisher": "Google",
-      "family": "Gemma",
-      "parameterCount": "4B",
-      "quantization": "4-bit",
-      "downloadBytes": 3029994301,
-      "minimumMemoryBytes": 6442450944,
-      "contextTokens": 131072,
-      "license": {
-        "name": "Gemma Terms of Use",
-        "url": "https://gemma.ai/resources/terms/",
-        "terms": "conditional"
-      },
-      "languages": [],
-      "strengths": [
-        "general",
-        "reasoning"
-      ],
-      "summaryKey": "catalog.gemma_3_4b.summary",
-      "benchmark": {
-        "qualityPassed": 29,
-        "qualityTotal": 30,
-        "tokensPerSecond": 135.0,
-        "peakMemoryBytes": 3618704456
-      },
-      "languageWeightBytes": 2560756736,
       "publishedSpeeds": []
     },
     {
