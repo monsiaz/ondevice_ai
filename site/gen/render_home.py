@@ -83,7 +83,7 @@ def home_body(site, lang):
 def whats_new_body(site, lang):
     catalog, locale = site.catalog, site.locales[lang]
     html = [f"<p>{locale.t('whatsnew.intro', version=catalog.live_version, day=locale.day(catalog.release['releasedOn']), checked=locale.day(catalog.release['checkedOn']))}</p>"]
-    html.append(coming_next(site, lang))
+    html.append(coming_next(site, lang, link=False))
     for version in reversed(catalog.versions):
         if version["version"] == (catalog.next_version or {}).get("version"):
             continue
