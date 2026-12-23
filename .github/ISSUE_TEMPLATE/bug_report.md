@@ -1,6 +1,6 @@
 ---
 name: Bug report
-about: Something in the app, the website or the data does not work as described
+about: Something in the app or the data does not work as described
 labels: bug
 ---
 
@@ -19,7 +19,7 @@ labels: bug
 
 - App version:
 - Device:
-- iOS or iPadOS version:
-- Engine: Apple Intelligence / downloaded model (which one):
+- iOS, iPadOS or Android version:
+- Model: Apple Intelligence / downloaded model (which one):
 
 If you report a wrong answer, quote the question and the answer. Issues are public: do not paste anything private.

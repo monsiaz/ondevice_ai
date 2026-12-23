@@ -16,3 +16,4 @@ jobs:
       - run: swift --version
       - run: swift build --package-path Packages/OnDeviceAICore
       - run: swift test --package-path Packages/OnDeviceAICore
+      - run: swift test --package-path examples/swift

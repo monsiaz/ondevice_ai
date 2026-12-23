@@ -1,6 +1,6 @@
 # Open source licences
 
-OnDeviceAI uses the following open source software.
+The iOS app uses the following open source software.
 
 | Project | Repository | Licence |
 |---|---|---|
@@ -9,16 +9,14 @@ OnDeviceAI uses the following open source software.
 | swift-transformers | https://github.com/huggingface/swift-transformers | Apache License 2.0 |
 | swift-huggingface | https://github.com/huggingface/swift-huggingface | Apache License 2.0 |
 
+The Android app runs its models with llama.cpp (https://github.com/ggml-org/llama.cpp, MIT License).
+
 The full licence text of each project is available in its repository.
 
 ## Models
 
-Each model you download in the app has its own licence, shown on its Hugging Face page. This list does not cover the licence of a model. You must follow the licence of every model you download.
-
-## This website
-
-The pages are static HTML built by the generator in `site/`, which uses the Python standard library only. They run no script and load no font, script or image from another host.
+Each model you download in the app has its own licence, shown on its Hugging Face page. This list does not cover the licence of a model. You must follow the licence of every model you download. The site lists them: https://ondevice.azcode.tech/en/licenses/
 
 ## The app
 
-OnDeviceAI is © Simon Azoulay, all rights reserved. Its source code is not part of this repository.
+OnDeviceAI is developed by Simon Azoulay and published by AZCODE, all rights reserved. Its source code is not part of this repository.
